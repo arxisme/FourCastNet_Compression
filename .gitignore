@@ -1,0 +1,45 @@
+# Python & OS caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.DS_Store
+Thumbs.db
+
+# Model checkpoints & large pretrained archives
+*.ckpt
+*.tar
+*.pth
+*.pt
+*.safetensors
+*.onnx
+
+# Large meteorological datasets & pre-decoded caches
+*.h5
+*.hdf5
+*.bin
+*.zarr/
+*.sif
+*.tar.gz
+tmp_cache/
+tmp_data/
+tmp_smoke/
+FourCastNet_v1/data/out_of_sample/
+FourCastNet_v1/data/stats/time_means.npy
+FourCastNet_v2/data/
+FourCastNet_v3/data/
+FourCastNet_v3/weights/backbone_v3.tar
+FourCastNet_v3/weights/static_aux_3ch*.npy
+FourCastNet_v3/weights/pruned/
+
+# Vendored packages & local environments
+vendor_pkgs/
+.venv/
+venv/
+env/
+
+# Cluster credentials & private configs
+.cluster/
+*secret*
+*.pem
+*.key

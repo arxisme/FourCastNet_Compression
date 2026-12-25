@@ -1,0 +1,7 @@
+Model,Depth (Blocks),Precision,Parameters (M),Latency (ms),Peak VRAM (GB)
+Backbone,12,Standard FP32,288.41,151.48,6.844
+Backbone,12,Pure FP16 (Spectral FP32),288.41,147.35,5.706
+Pruned_5L_Mid_KD_AR,7,Standard FP32,278.9,105.83,6.808
+Pruned_5L_Mid_KD_AR,7,Pure FP16 (Spectral FP32),278.9,101.73,5.673
+Pruned_5L_Mid_FT_AR,7,Standard FP32,278.9,105.77,6.808
+Pruned_5L_Mid_FT_AR,7,Pure FP16 (Spectral FP32),278.9,101.77,5.673

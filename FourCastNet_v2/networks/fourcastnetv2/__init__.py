@@ -1,0 +1,1 @@
+from networks.fourcastnetv2.sfnonet import FourierNeuralOperatorNet

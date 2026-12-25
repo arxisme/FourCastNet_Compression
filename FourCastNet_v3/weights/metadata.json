@@ -1,0 +1,5 @@
+{
+  "entrypoint": {
+    "name": "makani.models.model_package:load_time_loop"
+  }
+}

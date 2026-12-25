@@ -1,0 +1,38 @@
+Bootstrap: docker
+From: pytorch/pytorch:2.4.0-cuda12.1-cudnn9-devel
+
+%post
+    apt-get update
+    apt-get install -y git wget curl libhdf5-dev
+    pip3 install --no-cache-dir \
+        torch-harmonics \
+        nvidia-physicsnemo \
+        earth2studio \
+        h5py \
+        zarr \
+        gcsfs \
+        fsspec \
+        xarray \
+        huggingface_hub \
+        einops \
+        timm \
+        pandas \
+        matplotlib \
+        seaborn \
+        tqdm
+    # Install CRA5 API from GitHub for VAEformer compressed ERA5 decoding
+    pip3 install --no-cache-dir git+https://github.com/taohan10200/CRA5.git || true
+    apt-get clean
+    rm -rf /var/lib/apt/lists/*
+
+%environment
+    export LC_ALL=C.UTF-8
+    export PATH=/usr/local/bin:$PATH
+
+%runscript
+    exec python3 "$@"
+
+%labels
+    Author FourCastNetv2_Compression_Pipeline
+    Version 1.0
+    Cluster IIT_Guwahati_CSE_Cluster

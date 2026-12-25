@@ -1,0 +1,2693 @@
+nohup: ignoring input
+
+==================================================
+Starting fine-tuning for pruned_3_layer (Depth: 9)
+==================================================
+Dept Inside AFNONet: 9
+Starting Fine-Tuning...
+Epoch [1/20], Step [0/5836], Loss: 0.137076
+Epoch [1/20], Step [100/5836], Loss: 0.010548
+Epoch [1/20], Step [200/5836], Loss: 0.009696
+Epoch [1/20], Step [300/5836], Loss: 0.012391
+Epoch [1/20], Step [400/5836], Loss: 0.011135
+Epoch [1/20], Step [500/5836], Loss: 0.011737
+Epoch [1/20], Step [600/5836], Loss: 0.011904
+Epoch [1/20], Step [700/5836], Loss: 0.009524
+Epoch [1/20], Step [800/5836], Loss: 0.010843
+Epoch [1/20], Step [900/5836], Loss: 0.009847
+Epoch [1/20], Step [1000/5836], Loss: 0.008932
+Epoch [1/20], Step [1100/5836], Loss: 0.011457
+Epoch [1/20], Step [1200/5836], Loss: 0.010562
+Epoch [1/20], Step [1300/5836], Loss: 0.011097
+Epoch [1/20], Step [1400/5836], Loss: 0.008257
+Epoch [1/20], Step [1500/5836], Loss: 0.010562
+Epoch [1/20], Step [1600/5836], Loss: 0.008736
+Epoch [1/20], Step [1700/5836], Loss: 0.010814
+Epoch [1/20], Step [1800/5836], Loss: 0.011007
+Epoch [1/20], Step [1900/5836], Loss: 0.007956
+Epoch [1/20], Step [2000/5836], Loss: 0.010302
+Epoch [1/20], Step [2100/5836], Loss: 0.008105
+Epoch [1/20], Step [2200/5836], Loss: 0.008246
+Epoch [1/20], Step [2300/5836], Loss: 0.008178
+Epoch [1/20], Step [2400/5836], Loss: 0.010556
+Epoch [1/20], Step [2500/5836], Loss: 0.011097
+Epoch [1/20], Step [2600/5836], Loss: 0.010551
+Epoch [1/20], Step [2700/5836], Loss: 0.010483
+Epoch [1/20], Step [2800/5836], Loss: 0.009834
+Epoch [1/20], Step [2900/5836], Loss: 0.010118
+Epoch [1/20], Step [3000/5836], Loss: 0.008529
+Epoch [1/20], Step [3100/5836], Loss: 0.008330
+Epoch [1/20], Step [3200/5836], Loss: 0.010662
+Epoch [1/20], Step [3300/5836], Loss: 0.007917
+Epoch [1/20], Step [3400/5836], Loss: 0.011185
+Epoch [1/20], Step [3500/5836], Loss: 0.009819
+Epoch [1/20], Step [3600/5836], Loss: 0.008375
+Epoch [1/20], Step [3700/5836], Loss: 0.009956
+Epoch [1/20], Step [3800/5836], Loss: 0.010211
+Epoch [1/20], Step [3900/5836], Loss: 0.010977
+Epoch [1/20], Step [4000/5836], Loss: 0.007685
+Epoch [1/20], Step [4100/5836], Loss: 0.010340
+Epoch [1/20], Step [4200/5836], Loss: 0.008460
+Epoch [1/20], Step [4300/5836], Loss: 0.010269
+Epoch [1/20], Step [4400/5836], Loss: 0.007477
+Epoch [1/20], Step [4500/5836], Loss: 0.007882
+Epoch [1/20], Step [4600/5836], Loss: 0.010478
+Epoch [1/20], Step [4700/5836], Loss: 0.009851
+Epoch [1/20], Step [4800/5836], Loss: 0.007683
+Epoch [1/20], Step [4900/5836], Loss: 0.008330
+Epoch [1/20], Step [5000/5836], Loss: 0.008528
+Epoch [1/20], Step [5100/5836], Loss: 0.010250
+Epoch [1/20], Step [5200/5836], Loss: 0.008034
+Epoch [1/20], Step [5300/5836], Loss: 0.008088
+Epoch [1/20], Step [5400/5836], Loss: 0.008645
+Epoch [1/20], Step [5500/5836], Loss: 0.010309
+Epoch [1/20], Step [5600/5836], Loss: 0.009491
+Epoch [1/20], Step [5700/5836], Loss: 0.008042
+Epoch [1/20], Step [5800/5836], Loss: 0.008141
+Running epoch 1...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_1.ckpt ---
+Avg Latency: 174.11 ms (±3.30)
+Avg Z500 RMSE: 53.81 m^2/s^2
+Avg T850 RMSE: 0.58 K
+Avg Z500 ACC:  0.9986
+Epoch [2/20], Step [0/5836], Loss: 0.007382
+Epoch [2/20], Step [100/5836], Loss: 0.008190
+Epoch [2/20], Step [200/5836], Loss: 0.007611
+Epoch [2/20], Step [300/5836], Loss: 0.007900
+Epoch [2/20], Step [400/5836], Loss: 0.010016
+Epoch [2/20], Step [500/5836], Loss: 0.007827
+Epoch [2/20], Step [600/5836], Loss: 0.007766
+Epoch [2/20], Step [700/5836], Loss: 0.007825
+Epoch [2/20], Step [800/5836], Loss: 0.007660
+Epoch [2/20], Step [900/5836], Loss: 0.008152
+Epoch [2/20], Step [1000/5836], Loss: 0.008012
+Epoch [2/20], Step [1100/5836], Loss: 0.010072
+Epoch [2/20], Step [1200/5836], Loss: 0.007612
+Epoch [2/20], Step [1300/5836], Loss: 0.010534
+Epoch [2/20], Step [1400/5836], Loss: 0.007424
+Epoch [2/20], Step [1500/5836], Loss: 0.009927
+Epoch [2/20], Step [1600/5836], Loss: 0.009242
+Epoch [2/20], Step [1700/5836], Loss: 0.009169
+Epoch [2/20], Step [1800/5836], Loss: 0.007319
+Epoch [2/20], Step [1900/5836], Loss: 0.009720
+Epoch [2/20], Step [2000/5836], Loss: 0.008238
+Epoch [2/20], Step [2100/5836], Loss: 0.010050
+Epoch [2/20], Step [2200/5836], Loss: 0.007867
+Epoch [2/20], Step [2300/5836], Loss: 0.009804
+Epoch [2/20], Step [2400/5836], Loss: 0.009967
+Epoch [2/20], Step [2500/5836], Loss: 0.007267
+Epoch [2/20], Step [2600/5836], Loss: 0.009854
+Epoch [2/20], Step [2700/5836], Loss: 0.009955
+Epoch [2/20], Step [2800/5836], Loss: 0.009550
+Epoch [2/20], Step [2900/5836], Loss: 0.007946
+Epoch [2/20], Step [3000/5836], Loss: 0.009410
+Epoch [2/20], Step [3100/5836], Loss: 0.009552
+Epoch [2/20], Step [3200/5836], Loss: 0.010268
+Epoch [2/20], Step [3300/5836], Loss: 0.007966
+Epoch [2/20], Step [3400/5836], Loss: 0.010572
+Epoch [2/20], Step [3500/5836], Loss: 0.009963
+Epoch [2/20], Step [3600/5836], Loss: 0.008069
+Epoch [2/20], Step [3700/5836], Loss: 0.010398
+Epoch [2/20], Step [3800/5836], Loss: 0.010495
+Epoch [2/20], Step [3900/5836], Loss: 0.009847
+Epoch [2/20], Step [4000/5836], Loss: 0.009942
+Epoch [2/20], Step [4100/5836], Loss: 0.009661
+Epoch [2/20], Step [4200/5836], Loss: 0.009490
+Epoch [2/20], Step [4300/5836], Loss: 0.007938
+Epoch [2/20], Step [4400/5836], Loss: 0.009645
+Epoch [2/20], Step [4500/5836], Loss: 0.009951
+Epoch [2/20], Step [4600/5836], Loss: 0.009877
+Epoch [2/20], Step [4700/5836], Loss: 0.010119
+Epoch [2/20], Step [4800/5836], Loss: 0.007582
+Epoch [2/20], Step [4900/5836], Loss: 0.007916
+Epoch [2/20], Step [5000/5836], Loss: 0.007838
+Epoch [2/20], Step [5100/5836], Loss: 0.008144
+Epoch [2/20], Step [5200/5836], Loss: 0.010553
+Epoch [2/20], Step [5300/5836], Loss: 0.007757
+Epoch [2/20], Step [5400/5836], Loss: 0.009366
+Epoch [2/20], Step [5500/5836], Loss: 0.010081
+Epoch [2/20], Step [5600/5836], Loss: 0.008264
+Epoch [2/20], Step [5700/5836], Loss: 0.009631
+Epoch [2/20], Step [5800/5836], Loss: 0.009273
+Running epoch 2...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_2.ckpt ---
+Avg Latency: 176.56 ms (±3.48)
+Avg Z500 RMSE: 47.44 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9990
+Epoch [3/20], Step [0/5836], Loss: 0.009679
+Epoch [3/20], Step [100/5836], Loss: 0.007624
+Epoch [3/20], Step [200/5836], Loss: 0.007556
+Epoch [3/20], Step [300/5836], Loss: 0.007941
+Epoch [3/20], Step [400/5836], Loss: 0.007535
+Epoch [3/20], Step [500/5836], Loss: 0.008031
+Epoch [3/20], Step [600/5836], Loss: 0.008005
+Epoch [3/20], Step [700/5836], Loss: 0.009663
+Epoch [3/20], Step [800/5836], Loss: 0.007500
+Epoch [3/20], Step [900/5836], Loss: 0.009999
+Epoch [3/20], Step [1000/5836], Loss: 0.008041
+Epoch [3/20], Step [1100/5836], Loss: 0.007655
+Epoch [3/20], Step [1200/5836], Loss: 0.009687
+Epoch [3/20], Step [1300/5836], Loss: 0.007222
+Epoch [3/20], Step [1400/5836], Loss: 0.007558
+Epoch [3/20], Step [1500/5836], Loss: 0.009251
+Epoch [3/20], Step [1600/5836], Loss: 0.007500
+Epoch [3/20], Step [1700/5836], Loss: 0.007361
+Epoch [3/20], Step [1800/5836], Loss: 0.007314
+Epoch [3/20], Step [1900/5836], Loss: 0.007325
+Epoch [3/20], Step [2000/5836], Loss: 0.010564
+Epoch [3/20], Step [2100/5836], Loss: 0.007870
+Epoch [3/20], Step [2200/5836], Loss: 0.009184
+Epoch [3/20], Step [2300/5836], Loss: 0.010251
+Epoch [3/20], Step [2400/5836], Loss: 0.010028
+Epoch [3/20], Step [2500/5836], Loss: 0.009469
+Epoch [3/20], Step [2600/5836], Loss: 0.007991
+Epoch [3/20], Step [2700/5836], Loss: 0.009071
+Epoch [3/20], Step [2800/5836], Loss: 0.008408
+Epoch [3/20], Step [2900/5836], Loss: 0.009954
+Epoch [3/20], Step [3000/5836], Loss: 0.010072
+Epoch [3/20], Step [3100/5836], Loss: 0.009898
+Epoch [3/20], Step [3200/5836], Loss: 0.010463
+Epoch [3/20], Step [3300/5836], Loss: 0.007985
+Epoch [3/20], Step [3400/5836], Loss: 0.009545
+Epoch [3/20], Step [3500/5836], Loss: 0.009957
+Epoch [3/20], Step [3600/5836], Loss: 0.009742
+Epoch [3/20], Step [3700/5836], Loss: 0.009453
+Epoch [3/20], Step [3800/5836], Loss: 0.007520
+Epoch [3/20], Step [3900/5836], Loss: 0.009921
+Epoch [3/20], Step [4000/5836], Loss: 0.009730
+Epoch [3/20], Step [4100/5836], Loss: 0.009480
+Epoch [3/20], Step [4200/5836], Loss: 0.007893
+Epoch [3/20], Step [4300/5836], Loss: 0.009092
+Epoch [3/20], Step [4400/5836], Loss: 0.009713
+Epoch [3/20], Step [4500/5836], Loss: 0.009402
+Epoch [3/20], Step [4600/5836], Loss: 0.007399
+Epoch [3/20], Step [4700/5836], Loss: 0.007667
+Epoch [3/20], Step [4800/5836], Loss: 0.007475
+Epoch [3/20], Step [4900/5836], Loss: 0.007921
+Epoch [3/20], Step [5000/5836], Loss: 0.009389
+Epoch [3/20], Step [5100/5836], Loss: 0.009099
+Epoch [3/20], Step [5200/5836], Loss: 0.009585
+Epoch [3/20], Step [5300/5836], Loss: 0.009806
+Epoch [3/20], Step [5400/5836], Loss: 0.007118
+Epoch [3/20], Step [5500/5836], Loss: 0.010525
+Epoch [3/20], Step [5600/5836], Loss: 0.009795
+Epoch [3/20], Step [5700/5836], Loss: 0.007436
+Epoch [3/20], Step [5800/5836], Loss: 0.007633
+Running epoch 3...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_3.ckpt ---
+Avg Latency: 177.37 ms (±4.19)
+Avg Z500 RMSE: 48.83 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9989
+Epoch [4/20], Step [0/5836], Loss: 0.009473
+Epoch [4/20], Step [100/5836], Loss: 0.007364
+Epoch [4/20], Step [200/5836], Loss: 0.009459
+Epoch [4/20], Step [300/5836], Loss: 0.007225
+Epoch [4/20], Step [400/5836], Loss: 0.009432
+Epoch [4/20], Step [500/5836], Loss: 0.009389
+Epoch [4/20], Step [600/5836], Loss: 0.007619
+Epoch [4/20], Step [700/5836], Loss: 0.010091
+Epoch [4/20], Step [800/5836], Loss: 0.009727
+Epoch [4/20], Step [900/5836], Loss: 0.007325
+Epoch [4/20], Step [1000/5836], Loss: 0.007803
+Epoch [4/20], Step [1100/5836], Loss: 0.008012
+Epoch [4/20], Step [1200/5836], Loss: 0.010207
+Epoch [4/20], Step [1300/5836], Loss: 0.008355
+Epoch [4/20], Step [1400/5836], Loss: 0.009548
+Epoch [4/20], Step [1500/5836], Loss: 0.007383
+Epoch [4/20], Step [1600/5836], Loss: 0.010314
+Epoch [4/20], Step [1700/5836], Loss: 0.007258
+Epoch [4/20], Step [1800/5836], Loss: 0.009162
+Epoch [4/20], Step [1900/5836], Loss: 0.007099
+Epoch [4/20], Step [2000/5836], Loss: 0.007162
+Epoch [4/20], Step [2100/5836], Loss: 0.009537
+Epoch [4/20], Step [2200/5836], Loss: 0.009927
+Epoch [4/20], Step [2300/5836], Loss: 0.007503
+Epoch [4/20], Step [2400/5836], Loss: 0.007411
+Epoch [4/20], Step [2500/5836], Loss: 0.009352
+Epoch [4/20], Step [2600/5836], Loss: 0.007317
+Epoch [4/20], Step [2700/5836], Loss: 0.009186
+Epoch [4/20], Step [2800/5836], Loss: 0.007616
+Epoch [4/20], Step [2900/5836], Loss: 0.009537
+Epoch [4/20], Step [3000/5836], Loss: 0.009998
+Epoch [4/20], Step [3100/5836], Loss: 0.007315
+Epoch [4/20], Step [3200/5836], Loss: 0.009879
+Epoch [4/20], Step [3300/5836], Loss: 0.007498
+Epoch [4/20], Step [3400/5836], Loss: 0.009809
+Epoch [4/20], Step [3500/5836], Loss: 0.009592
+Epoch [4/20], Step [3600/5836], Loss: 0.009788
+Epoch [4/20], Step [3700/5836], Loss: 0.009543
+Epoch [4/20], Step [3800/5836], Loss: 0.007571
+Epoch [4/20], Step [3900/5836], Loss: 0.007227
+Epoch [4/20], Step [4000/5836], Loss: 0.009673
+Epoch [4/20], Step [4100/5836], Loss: 0.009890
+Epoch [4/20], Step [4200/5836], Loss: 0.007699
+Epoch [4/20], Step [4300/5836], Loss: 0.007682
+Epoch [4/20], Step [4400/5836], Loss: 0.009469
+Epoch [4/20], Step [4500/5836], Loss: 0.007075
+Epoch [4/20], Step [4600/5836], Loss: 0.007525
+Epoch [4/20], Step [4700/5836], Loss: 0.007475
+Epoch [4/20], Step [4800/5836], Loss: 0.007539
+Epoch [4/20], Step [4900/5836], Loss: 0.007843
+Epoch [4/20], Step [5000/5836], Loss: 0.009583
+Epoch [4/20], Step [5100/5836], Loss: 0.009064
+Epoch [4/20], Step [5200/5836], Loss: 0.009701
+Epoch [4/20], Step [5300/5836], Loss: 0.009496
+Epoch [4/20], Step [5400/5836], Loss: 0.007693
+Epoch [4/20], Step [5500/5836], Loss: 0.010108
+Epoch [4/20], Step [5600/5836], Loss: 0.007689
+Epoch [4/20], Step [5700/5836], Loss: 0.010109
+Epoch [4/20], Step [5800/5836], Loss: 0.007239
+Running epoch 4...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_4.ckpt ---
+Avg Latency: 191.97 ms (±2.37)
+Avg Z500 RMSE: 48.66 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9989
+Epoch [5/20], Step [0/5836], Loss: 0.009752
+Epoch [5/20], Step [100/5836], Loss: 0.007114
+Epoch [5/20], Step [200/5836], Loss: 0.007269
+Epoch [5/20], Step [300/5836], Loss: 0.007663
+Epoch [5/20], Step [400/5836], Loss: 0.007557
+Epoch [5/20], Step [500/5836], Loss: 0.007036
+Epoch [5/20], Step [600/5836], Loss: 0.009912
+Epoch [5/20], Step [700/5836], Loss: 0.008974
+Epoch [5/20], Step [800/5836], Loss: 0.007811
+Epoch [5/20], Step [900/5836], Loss: 0.007057
+Epoch [5/20], Step [1000/5836], Loss: 0.007596
+Epoch [5/20], Step [1100/5836], Loss: 0.008993
+Epoch [5/20], Step [1200/5836], Loss: 0.007024
+Epoch [5/20], Step [1300/5836], Loss: 0.009868
+Epoch [5/20], Step [1400/5836], Loss: 0.007853
+Epoch [5/20], Step [1500/5836], Loss: 0.007930
+Epoch [5/20], Step [1600/5836], Loss: 0.009538
+Epoch [5/20], Step [1700/5836], Loss: 0.007103
+Epoch [5/20], Step [1800/5836], Loss: 0.009410
+Epoch [5/20], Step [1900/5836], Loss: 0.009591
+Epoch [5/20], Step [2000/5836], Loss: 0.007694
+Epoch [5/20], Step [2100/5836], Loss: 0.007315
+Epoch [5/20], Step [2200/5836], Loss: 0.009127
+Epoch [5/20], Step [2300/5836], Loss: 0.008963
+Epoch [5/20], Step [2400/5836], Loss: 0.007034
+Epoch [5/20], Step [2500/5836], Loss: 0.009230
+Epoch [5/20], Step [2600/5836], Loss: 0.009501
+Epoch [5/20], Step [2700/5836], Loss: 0.009384
+Epoch [5/20], Step [2800/5836], Loss: 0.008204
+Epoch [5/20], Step [2900/5836], Loss: 0.010342
+Epoch [5/20], Step [3000/5836], Loss: 0.009701
+Epoch [5/20], Step [3100/5836], Loss: 0.009327
+Epoch [5/20], Step [3200/5836], Loss: 0.008130
+Epoch [5/20], Step [3300/5836], Loss: 0.007368
+Epoch [5/20], Step [3400/5836], Loss: 0.010001
+Epoch [5/20], Step [3500/5836], Loss: 0.006975
+Epoch [5/20], Step [3600/5836], Loss: 0.007337
+Epoch [5/20], Step [3700/5836], Loss: 0.007434
+Epoch [5/20], Step [3800/5836], Loss: 0.006990
+Epoch [5/20], Step [3900/5836], Loss: 0.009379
+Epoch [5/20], Step [4000/5836], Loss: 0.009257
+Epoch [5/20], Step [4100/5836], Loss: 0.009441
+Epoch [5/20], Step [4200/5836], Loss: 0.009915
+Epoch [5/20], Step [4300/5836], Loss: 0.007900
+Epoch [5/20], Step [4400/5836], Loss: 0.010137
+Epoch [5/20], Step [4500/5836], Loss: 0.007444
+Epoch [5/20], Step [4600/5836], Loss: 0.009354
+Epoch [5/20], Step [4700/5836], Loss: 0.009894
+Epoch [5/20], Step [4800/5836], Loss: 0.007249
+Epoch [5/20], Step [4900/5836], Loss: 0.009671
+Epoch [5/20], Step [5000/5836], Loss: 0.010106
+Epoch [5/20], Step [5100/5836], Loss: 0.009689
+Epoch [5/20], Step [5200/5836], Loss: 0.007004
+Epoch [5/20], Step [5300/5836], Loss: 0.010109
+Epoch [5/20], Step [5400/5836], Loss: 0.009449
+Epoch [5/20], Step [5500/5836], Loss: 0.008841
+Epoch [5/20], Step [5600/5836], Loss: 0.009407
+Epoch [5/20], Step [5700/5836], Loss: 0.009690
+Epoch [5/20], Step [5800/5836], Loss: 0.009815
+Running epoch 5...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_5.ckpt ---
+Avg Latency: 192.67 ms (±5.33)
+Avg Z500 RMSE: 47.29 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9990
+Epoch [6/20], Step [0/5836], Loss: 0.009305
+Epoch [6/20], Step [100/5836], Loss: 0.009285
+Epoch [6/20], Step [200/5836], Loss: 0.009142
+Epoch [6/20], Step [300/5836], Loss: 0.009650
+Epoch [6/20], Step [400/5836], Loss: 0.008723
+Epoch [6/20], Step [500/5836], Loss: 0.007687
+Epoch [6/20], Step [600/5836], Loss: 0.009016
+Epoch [6/20], Step [700/5836], Loss: 0.008012
+Epoch [6/20], Step [800/5836], Loss: 0.009099
+Epoch [6/20], Step [900/5836], Loss: 0.007516
+Epoch [6/20], Step [1000/5836], Loss: 0.007142
+Epoch [6/20], Step [1100/5836], Loss: 0.007884
+Epoch [6/20], Step [1200/5836], Loss: 0.009279
+Epoch [6/20], Step [1300/5836], Loss: 0.007311
+Epoch [6/20], Step [1400/5836], Loss: 0.007113
+Epoch [6/20], Step [1500/5836], Loss: 0.009737
+Epoch [6/20], Step [1600/5836], Loss: 0.007182
+Epoch [6/20], Step [1700/5836], Loss: 0.007529
+Epoch [6/20], Step [1800/5836], Loss: 0.010024
+Epoch [6/20], Step [1900/5836], Loss: 0.007336
+Epoch [6/20], Step [2000/5836], Loss: 0.008943
+Epoch [6/20], Step [2100/5836], Loss: 0.007564
+Epoch [6/20], Step [2200/5836], Loss: 0.007219
+Epoch [6/20], Step [2300/5836], Loss: 0.008968
+Epoch [6/20], Step [2400/5836], Loss: 0.009840
+Epoch [6/20], Step [2500/5836], Loss: 0.008045
+Epoch [6/20], Step [2600/5836], Loss: 0.009446
+Epoch [6/20], Step [2700/5836], Loss: 0.009326
+Epoch [6/20], Step [2800/5836], Loss: 0.007351
+Epoch [6/20], Step [2900/5836], Loss: 0.007382
+Epoch [6/20], Step [3000/5836], Loss: 0.008696
+Epoch [6/20], Step [3100/5836], Loss: 0.007762
+Epoch [6/20], Step [3200/5836], Loss: 0.009622
+Epoch [6/20], Step [3300/5836], Loss: 0.007087
+Epoch [6/20], Step [3400/5836], Loss: 0.009496
+Epoch [6/20], Step [3500/5836], Loss: 0.009374
+Epoch [6/20], Step [3600/5836], Loss: 0.009255
+Epoch [6/20], Step [3700/5836], Loss: 0.007156
+Epoch [6/20], Step [3800/5836], Loss: 0.009801
+Epoch [6/20], Step [3900/5836], Loss: 0.007135
+Epoch [6/20], Step [4000/5836], Loss: 0.009510
+Epoch [6/20], Step [4100/5836], Loss: 0.009379
+Epoch [6/20], Step [4200/5836], Loss: 0.009103
+Epoch [6/20], Step [4300/5836], Loss: 0.007126
+Epoch [6/20], Step [4400/5836], Loss: 0.007378
+Epoch [6/20], Step [4500/5836], Loss: 0.007377
+Epoch [6/20], Step [4600/5836], Loss: 0.009126
+Epoch [6/20], Step [4700/5836], Loss: 0.009294
+Epoch [6/20], Step [4800/5836], Loss: 0.009657
+Epoch [6/20], Step [4900/5836], Loss: 0.009202
+Epoch [6/20], Step [5000/5836], Loss: 0.007269
+Epoch [6/20], Step [5100/5836], Loss: 0.007071
+Epoch [6/20], Step [5200/5836], Loss: 0.006792
+Epoch [6/20], Step [5300/5836], Loss: 0.009847
+Epoch [6/20], Step [5400/5836], Loss: 0.007425
+Epoch [6/20], Step [5500/5836], Loss: 0.009681
+Epoch [6/20], Step [5600/5836], Loss: 0.007543
+Epoch [6/20], Step [5700/5836], Loss: 0.009022
+Epoch [6/20], Step [5800/5836], Loss: 0.007489
+Running epoch 6...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_6.ckpt ---
+Avg Latency: 192.45 ms (±3.93)
+Avg Z500 RMSE: 44.79 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9991
+Epoch [7/20], Step [0/5836], Loss: 0.006767
+Epoch [7/20], Step [100/5836], Loss: 0.007148
+Epoch [7/20], Step [200/5836], Loss: 0.009503
+Epoch [7/20], Step [300/5836], Loss: 0.009047
+Epoch [7/20], Step [400/5836], Loss: 0.007222
+Epoch [7/20], Step [500/5836], Loss: 0.009638
+Epoch [7/20], Step [600/5836], Loss: 0.007371
+Epoch [7/20], Step [700/5836], Loss: 0.007221
+Epoch [7/20], Step [800/5836], Loss: 0.006994
+Epoch [7/20], Step [900/5836], Loss: 0.007717
+Epoch [7/20], Step [1000/5836], Loss: 0.009666
+Epoch [7/20], Step [1100/5836], Loss: 0.008553
+Epoch [7/20], Step [1200/5836], Loss: 0.007757
+Epoch [7/20], Step [1300/5836], Loss: 0.009715
+Epoch [7/20], Step [1400/5836], Loss: 0.007501
+Epoch [7/20], Step [1500/5836], Loss: 0.007175
+Epoch [7/20], Step [1600/5836], Loss: 0.007485
+Epoch [7/20], Step [1700/5836], Loss: 0.009365
+Epoch [7/20], Step [1800/5836], Loss: 0.009298
+Epoch [7/20], Step [1900/5836], Loss: 0.007493
+Epoch [7/20], Step [2000/5836], Loss: 0.009195
+Epoch [7/20], Step [2100/5836], Loss: 0.009841
+Epoch [7/20], Step [2200/5836], Loss: 0.007013
+Epoch [7/20], Step [2300/5836], Loss: 0.009406
+Epoch [7/20], Step [2400/5836], Loss: 0.007692
+Epoch [7/20], Step [2500/5836], Loss: 0.007426
+Epoch [7/20], Step [2600/5836], Loss: 0.009279
+Epoch [7/20], Step [2700/5836], Loss: 0.009985
+Epoch [7/20], Step [2800/5836], Loss: 0.009228
+Epoch [7/20], Step [2900/5836], Loss: 0.008907
+Epoch [7/20], Step [3000/5836], Loss: 0.009116
+Epoch [7/20], Step [3100/5836], Loss: 0.009264
+Epoch [7/20], Step [3200/5836], Loss: 0.007778
+Epoch [7/20], Step [3300/5836], Loss: 0.007400
+Epoch [7/20], Step [3400/5836], Loss: 0.007202
+Epoch [7/20], Step [3500/5836], Loss: 0.007322
+Epoch [7/20], Step [3600/5836], Loss: 0.007321
+Epoch [7/20], Step [3700/5836], Loss: 0.007217
+Epoch [7/20], Step [3800/5836], Loss: 0.007244
+Epoch [7/20], Step [3900/5836], Loss: 0.007163
+Epoch [7/20], Step [4000/5836], Loss: 0.009566
+Epoch [7/20], Step [4100/5836], Loss: 0.009562
+Epoch [7/20], Step [4200/5836], Loss: 0.009066
+Epoch [7/20], Step [4300/5836], Loss: 0.009732
+Epoch [7/20], Step [4400/5836], Loss: 0.009319
+Epoch [7/20], Step [4500/5836], Loss: 0.009530
+Epoch [7/20], Step [4600/5836], Loss: 0.009242
+Epoch [7/20], Step [4700/5836], Loss: 0.007491
+Epoch [7/20], Step [4800/5836], Loss: 0.007643
+Epoch [7/20], Step [4900/5836], Loss: 0.007160
+Epoch [7/20], Step [5000/5836], Loss: 0.008933
+Epoch [7/20], Step [5100/5836], Loss: 0.007037
+Epoch [7/20], Step [5200/5836], Loss: 0.008416
+Epoch [7/20], Step [5300/5836], Loss: 0.006883
+Epoch [7/20], Step [5400/5836], Loss: 0.008994
+Epoch [7/20], Step [5500/5836], Loss: 0.007341
+Epoch [7/20], Step [5600/5836], Loss: 0.009480
+Epoch [7/20], Step [5700/5836], Loss: 0.007151
+Epoch [7/20], Step [5800/5836], Loss: 0.009340
+Running epoch 7...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_7.ckpt ---
+Avg Latency: 191.81 ms (±4.67)
+Avg Z500 RMSE: 45.36 m^2/s^2
+Avg T850 RMSE: 0.56 K
+Avg Z500 ACC:  0.9990
+Epoch [8/20], Step [0/5836], Loss: 0.009165
+Epoch [8/20], Step [100/5836], Loss: 0.008752
+Epoch [8/20], Step [200/5836], Loss: 0.006756
+Epoch [8/20], Step [300/5836], Loss: 0.006734
+Epoch [8/20], Step [400/5836], Loss: 0.008948
+Epoch [8/20], Step [500/5836], Loss: 0.008750
+Epoch [8/20], Step [600/5836], Loss: 0.009209
+Epoch [8/20], Step [700/5836], Loss: 0.009375
+Epoch [8/20], Step [800/5836], Loss: 0.009128
+Epoch [8/20], Step [900/5836], Loss: 0.007549
+Epoch [8/20], Step [1000/5836], Loss: 0.006752
+Epoch [8/20], Step [1100/5836], Loss: 0.006901
+Epoch [8/20], Step [1200/5836], Loss: 0.006922
+Epoch [8/20], Step [1300/5836], Loss: 0.006863
+Epoch [8/20], Step [1400/5836], Loss: 0.007036
+Epoch [8/20], Step [1500/5836], Loss: 0.008959
+Epoch [8/20], Step [1600/5836], Loss: 0.007276
+Epoch [8/20], Step [1700/5836], Loss: 0.007247
+Epoch [8/20], Step [1800/5836], Loss: 0.009332
+Epoch [8/20], Step [1900/5836], Loss: 0.009452
+Epoch [8/20], Step [2000/5836], Loss: 0.009085
+Epoch [8/20], Step [2100/5836], Loss: 0.009330
+Epoch [8/20], Step [2200/5836], Loss: 0.006731
+Epoch [8/20], Step [2300/5836], Loss: 0.008557
+Epoch [8/20], Step [2400/5836], Loss: 0.009420
+Epoch [8/20], Step [2500/5836], Loss: 0.008961
+Epoch [8/20], Step [2600/5836], Loss: 0.006622
+Epoch [8/20], Step [2700/5836], Loss: 0.009196
+Epoch [8/20], Step [2800/5836], Loss: 0.007179
+Epoch [8/20], Step [2900/5836], Loss: 0.007375
+Epoch [8/20], Step [3000/5836], Loss: 0.007566
+Epoch [8/20], Step [3100/5836], Loss: 0.009281
+Epoch [8/20], Step [3200/5836], Loss: 0.009124
+Epoch [8/20], Step [3300/5836], Loss: 0.007063
+Epoch [8/20], Step [3400/5836], Loss: 0.008739
+Epoch [8/20], Step [3500/5836], Loss: 0.008495
+Epoch [8/20], Step [3600/5836], Loss: 0.007306
+Epoch [8/20], Step [3700/5836], Loss: 0.007076
+Epoch [8/20], Step [3800/5836], Loss: 0.007189
+Epoch [8/20], Step [3900/5836], Loss: 0.007384
+Epoch [8/20], Step [4000/5836], Loss: 0.009858
+Epoch [8/20], Step [4100/5836], Loss: 0.009481
+Epoch [8/20], Step [4200/5836], Loss: 0.009274
+Epoch [8/20], Step [4300/5836], Loss: 0.007236
+Epoch [8/20], Step [4400/5836], Loss: 0.007894
+Epoch [8/20], Step [4500/5836], Loss: 0.009065
+Epoch [8/20], Step [4600/5836], Loss: 0.007249
+Epoch [8/20], Step [4700/5836], Loss: 0.009541
+Epoch [8/20], Step [4800/5836], Loss: 0.009648
+Epoch [8/20], Step [4900/5836], Loss: 0.006914
+Epoch [8/20], Step [5000/5836], Loss: 0.008819
+Epoch [8/20], Step [5100/5836], Loss: 0.008612
+Epoch [8/20], Step [5200/5836], Loss: 0.007215
+Epoch [8/20], Step [5300/5836], Loss: 0.007386
+Epoch [8/20], Step [5400/5836], Loss: 0.007352
+Epoch [8/20], Step [5500/5836], Loss: 0.009399
+Epoch [8/20], Step [5600/5836], Loss: 0.009502
+Epoch [8/20], Step [5700/5836], Loss: 0.009145
+Epoch [8/20], Step [5800/5836], Loss: 0.008723
+Running epoch 8...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_8.ckpt ---
+Avg Latency: 191.48 ms (±2.76)
+Avg Z500 RMSE: 45.36 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9991
+Epoch [9/20], Step [0/5836], Loss: 0.007283
+Epoch [9/20], Step [100/5836], Loss: 0.007445
+Epoch [9/20], Step [200/5836], Loss: 0.009095
+Epoch [9/20], Step [300/5836], Loss: 0.008993
+Epoch [9/20], Step [400/5836], Loss: 0.009333
+Epoch [9/20], Step [500/5836], Loss: 0.008783
+Epoch [9/20], Step [600/5836], Loss: 0.009025
+Epoch [9/20], Step [700/5836], Loss: 0.008837
+Epoch [9/20], Step [800/5836], Loss: 0.006919
+Epoch [9/20], Step [900/5836], Loss: 0.007742
+Epoch [9/20], Step [1000/5836], Loss: 0.008359
+Epoch [9/20], Step [1100/5836], Loss: 0.006660
+Epoch [9/20], Step [1200/5836], Loss: 0.007247
+Epoch [9/20], Step [1300/5836], Loss: 0.007111
+Epoch [9/20], Step [1400/5836], Loss: 0.008753
+Epoch [9/20], Step [1500/5836], Loss: 0.007468
+Epoch [9/20], Step [1600/5836], Loss: 0.006951
+Epoch [9/20], Step [1700/5836], Loss: 0.009217
+Epoch [9/20], Step [1800/5836], Loss: 0.009324
+Epoch [9/20], Step [1900/5836], Loss: 0.007545
+Epoch [9/20], Step [2000/5836], Loss: 0.007277
+Epoch [9/20], Step [2100/5836], Loss: 0.007161
+Epoch [9/20], Step [2200/5836], Loss: 0.009331
+Epoch [9/20], Step [2300/5836], Loss: 0.009619
+Epoch [9/20], Step [2400/5836], Loss: 0.009276
+Epoch [9/20], Step [2500/5836], Loss: 0.007234
+Epoch [9/20], Step [2600/5836], Loss: 0.007463
+Epoch [9/20], Step [2700/5836], Loss: 0.009555
+Epoch [9/20], Step [2800/5836], Loss: 0.006585
+Epoch [9/20], Step [2900/5836], Loss: 0.009158
+Epoch [9/20], Step [3000/5836], Loss: 0.009295
+Epoch [9/20], Step [3100/5836], Loss: 0.009698
+Epoch [9/20], Step [3200/5836], Loss: 0.007087
+Epoch [9/20], Step [3300/5836], Loss: 0.007066
+Epoch [9/20], Step [3400/5836], Loss: 0.008433
+Epoch [9/20], Step [3500/5836], Loss: 0.008937
+Epoch [9/20], Step [3600/5836], Loss: 0.007356
+Epoch [9/20], Step [3700/5836], Loss: 0.007108
+Epoch [9/20], Step [3800/5836], Loss: 0.006721
+Epoch [9/20], Step [3900/5836], Loss: 0.009248
+Epoch [9/20], Step [4000/5836], Loss: 0.009877
+Epoch [9/20], Step [4100/5836], Loss: 0.007008
+Epoch [9/20], Step [4200/5836], Loss: 0.006969
+Epoch [9/20], Step [4300/5836], Loss: 0.006949
+Epoch [9/20], Step [4400/5836], Loss: 0.006896
+Epoch [9/20], Step [4500/5836], Loss: 0.007134
+Epoch [9/20], Step [4600/5836], Loss: 0.009906
+Epoch [9/20], Step [4700/5836], Loss: 0.009187
+Epoch [9/20], Step [4800/5836], Loss: 0.007541
+Epoch [9/20], Step [4900/5836], Loss: 0.007514
+Epoch [9/20], Step [5000/5836], Loss: 0.006844
+Epoch [9/20], Step [5100/5836], Loss: 0.008854
+Epoch [9/20], Step [5200/5836], Loss: 0.007461
+Epoch [9/20], Step [5300/5836], Loss: 0.007018
+Epoch [9/20], Step [5400/5836], Loss: 0.007776
+Epoch [9/20], Step [5500/5836], Loss: 0.009140
+Epoch [9/20], Step [5600/5836], Loss: 0.006963
+Epoch [9/20], Step [5700/5836], Loss: 0.007041
+Epoch [9/20], Step [5800/5836], Loss: 0.009669
+Running epoch 9...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_9.ckpt ---
+Avg Latency: 191.27 ms (±6.14)
+Avg Z500 RMSE: 54.10 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9986
+Epoch [10/20], Step [0/5836], Loss: 0.008940
+Epoch [10/20], Step [100/5836], Loss: 0.007295
+Epoch [10/20], Step [200/5836], Loss: 0.009073
+Epoch [10/20], Step [300/5836], Loss: 0.007346
+Epoch [10/20], Step [400/5836], Loss: 0.007007
+Epoch [10/20], Step [500/5836], Loss: 0.007069
+Epoch [10/20], Step [600/5836], Loss: 0.008797
+Epoch [10/20], Step [700/5836], Loss: 0.008930
+Epoch [10/20], Step [800/5836], Loss: 0.006900
+Epoch [10/20], Step [900/5836], Loss: 0.008842
+Epoch [10/20], Step [1000/5836], Loss: 0.008976
+Epoch [10/20], Step [1100/5836], Loss: 0.009546
+Epoch [10/20], Step [1200/5836], Loss: 0.008933
+Epoch [10/20], Step [1300/5836], Loss: 0.006465
+Epoch [10/20], Step [1400/5836], Loss: 0.009193
+Epoch [10/20], Step [1500/5836], Loss: 0.007558
+Epoch [10/20], Step [1600/5836], Loss: 0.009097
+Epoch [10/20], Step [1700/5836], Loss: 0.008910
+Epoch [10/20], Step [1800/5836], Loss: 0.009490
+Epoch [10/20], Step [1900/5836], Loss: 0.009111
+Epoch [10/20], Step [2000/5836], Loss: 0.008992
+Epoch [10/20], Step [2100/5836], Loss: 0.008796
+Epoch [10/20], Step [2200/5836], Loss: 0.006837
+Epoch [10/20], Step [2300/5836], Loss: 0.009233
+Epoch [10/20], Step [2400/5836], Loss: 0.008766
+Epoch [10/20], Step [2500/5836], Loss: 0.008784
+Epoch [10/20], Step [2600/5836], Loss: 0.008925
+Epoch [10/20], Step [2700/5836], Loss: 0.007107
+Epoch [10/20], Step [2800/5836], Loss: 0.009908
+Epoch [10/20], Step [2900/5836], Loss: 0.009871
+Epoch [10/20], Step [3000/5836], Loss: 0.009093
+Epoch [10/20], Step [3100/5836], Loss: 0.007532
+Epoch [10/20], Step [3200/5836], Loss: 0.008715
+Epoch [10/20], Step [3300/5836], Loss: 0.006806
+Epoch [10/20], Step [3400/5836], Loss: 0.007153
+Epoch [10/20], Step [3500/5836], Loss: 0.007041
+Epoch [10/20], Step [3600/5836], Loss: 0.007058
+Epoch [10/20], Step [3700/5836], Loss: 0.007684
+Epoch [10/20], Step [3800/5836], Loss: 0.008670
+Epoch [10/20], Step [3900/5836], Loss: 0.009162
+Epoch [10/20], Step [4000/5836], Loss: 0.008953
+Epoch [10/20], Step [4100/5836], Loss: 0.006809
+Epoch [10/20], Step [4200/5836], Loss: 0.009749
+Epoch [10/20], Step [4300/5836], Loss: 0.008910
+Epoch [10/20], Step [4400/5836], Loss: 0.009021
+Epoch [10/20], Step [4500/5836], Loss: 0.008933
+Epoch [10/20], Step [4600/5836], Loss: 0.008911
+Epoch [10/20], Step [4700/5836], Loss: 0.009334
+Epoch [10/20], Step [4800/5836], Loss: 0.007125
+Epoch [10/20], Step [4900/5836], Loss: 0.008703
+Epoch [10/20], Step [5000/5836], Loss: 0.007495
+Epoch [10/20], Step [5100/5836], Loss: 0.008963
+Epoch [10/20], Step [5200/5836], Loss: 0.009400
+Epoch [10/20], Step [5300/5836], Loss: 0.008852
+Epoch [10/20], Step [5400/5836], Loss: 0.007198
+Epoch [10/20], Step [5500/5836], Loss: 0.009789
+Epoch [10/20], Step [5600/5836], Loss: 0.007057
+Epoch [10/20], Step [5700/5836], Loss: 0.009206
+Epoch [10/20], Step [5800/5836], Loss: 0.007673
+Running epoch 10...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_10.ckpt ---
+Avg Latency: 192.01 ms (±2.71)
+Avg Z500 RMSE: 50.01 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9988
+Epoch [11/20], Step [0/5836], Loss: 0.009073
+Epoch [11/20], Step [100/5836], Loss: 0.008261
+Epoch [11/20], Step [200/5836], Loss: 0.007948
+Epoch [11/20], Step [300/5836], Loss: 0.008396
+Epoch [11/20], Step [400/5836], Loss: 0.009207
+Epoch [11/20], Step [500/5836], Loss: 0.006165
+Epoch [11/20], Step [600/5836], Loss: 0.006779
+Epoch [11/20], Step [700/5836], Loss: 0.007724
+Epoch [11/20], Step [800/5836], Loss: 0.005967
+Epoch [11/20], Step [900/5836], Loss: 0.008484
+Epoch [11/20], Step [1000/5836], Loss: 0.008781
+Epoch [11/20], Step [1100/5836], Loss: 0.008604
+Epoch [11/20], Step [1200/5836], Loss: 0.006128
+Epoch [11/20], Step [1300/5836], Loss: 0.006137
+Epoch [11/20], Step [1400/5836], Loss: 0.006369
+Epoch [11/20], Step [1500/5836], Loss: 0.008270
+Epoch [11/20], Step [1600/5836], Loss: 0.007165
+Epoch [11/20], Step [1700/5836], Loss: 0.006378
+Epoch [11/20], Step [1800/5836], Loss: 0.008211
+Epoch [11/20], Step [1900/5836], Loss: 0.006602
+Epoch [11/20], Step [2000/5836], Loss: 0.006737
+Epoch [11/20], Step [2100/5836], Loss: 0.006585
+Epoch [11/20], Step [2200/5836], Loss: 0.008670
+Epoch [11/20], Step [2300/5836], Loss: 0.006342
+Epoch [11/20], Step [2400/5836], Loss: 0.006599
+Epoch [11/20], Step [2500/5836], Loss: 0.006588
+Epoch [11/20], Step [2600/5836], Loss: 0.006451
+Epoch [11/20], Step [2700/5836], Loss: 0.008365
+Epoch [11/20], Step [2800/5836], Loss: 0.006883
+Epoch [11/20], Step [2900/5836], Loss: 0.006919
+Epoch [11/20], Step [3000/5836], Loss: 0.006587
+Epoch [11/20], Step [3100/5836], Loss: 0.006126
+Epoch [11/20], Step [3200/5836], Loss: 0.008462
+Epoch [11/20], Step [3300/5836], Loss: 0.007586
+Epoch [11/20], Step [3400/5836], Loss: 0.006365
+Epoch [11/20], Step [3500/5836], Loss: 0.008230
+Epoch [11/20], Step [3600/5836], Loss: 0.007001
+Epoch [11/20], Step [3700/5836], Loss: 0.006714
+Epoch [11/20], Step [3800/5836], Loss: 0.008120
+Epoch [11/20], Step [3900/5836], Loss: 0.006142
+Epoch [11/20], Step [4000/5836], Loss: 0.007028
+Epoch [11/20], Step [4100/5836], Loss: 0.008335
+Epoch [11/20], Step [4200/5836], Loss: 0.006676
+Epoch [11/20], Step [4300/5836], Loss: 0.006453
+Epoch [11/20], Step [4400/5836], Loss: 0.006043
+Epoch [11/20], Step [4500/5836], Loss: 0.006311
+Epoch [11/20], Step [4600/5836], Loss: 0.006434
+Epoch [11/20], Step [4700/5836], Loss: 0.006592
+Epoch [11/20], Step [4800/5836], Loss: 0.008551
+Epoch [11/20], Step [4900/5836], Loss: 0.006250
+Epoch [11/20], Step [5000/5836], Loss: 0.006321
+Epoch [11/20], Step [5100/5836], Loss: 0.006363
+Epoch [11/20], Step [5200/5836], Loss: 0.006380
+Epoch [11/20], Step [5300/5836], Loss: 0.006745
+Epoch [11/20], Step [5400/5836], Loss: 0.008598
+Epoch [11/20], Step [5500/5836], Loss: 0.006424
+Epoch [11/20], Step [5600/5836], Loss: 0.009001
+Epoch [11/20], Step [5700/5836], Loss: 0.006153
+Epoch [11/20], Step [5800/5836], Loss: 0.008300
+Running epoch 11...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_11.ckpt ---
+Avg Latency: 191.88 ms (±2.58)
+Avg Z500 RMSE: 38.08 m^2/s^2
+Avg T850 RMSE: 0.54 K
+Avg Z500 ACC:  0.9993
+Epoch [12/20], Step [0/5836], Loss: 0.006695
+Epoch [12/20], Step [100/5836], Loss: 0.006522
+Epoch [12/20], Step [200/5836], Loss: 0.008980
+Epoch [12/20], Step [300/5836], Loss: 0.006629
+Epoch [12/20], Step [400/5836], Loss: 0.006189
+Epoch [12/20], Step [500/5836], Loss: 0.006300
+Epoch [12/20], Step [600/5836], Loss: 0.006703
+Epoch [12/20], Step [700/5836], Loss: 0.006662
+Epoch [12/20], Step [800/5836], Loss: 0.008165
+Epoch [12/20], Step [900/5836], Loss: 0.008369
+Epoch [12/20], Step [1000/5836], Loss: 0.006287
+Epoch [12/20], Step [1100/5836], Loss: 0.006944
+Epoch [12/20], Step [1200/5836], Loss: 0.006480
+Epoch [12/20], Step [1300/5836], Loss: 0.006708
+Epoch [12/20], Step [1400/5836], Loss: 0.008206
+Epoch [12/20], Step [1500/5836], Loss: 0.006562
+Epoch [12/20], Step [1600/5836], Loss: 0.006007
+Epoch [12/20], Step [1700/5836], Loss: 0.008574
+Epoch [12/20], Step [1800/5836], Loss: 0.008034
+Epoch [12/20], Step [1900/5836], Loss: 0.006308
+Epoch [12/20], Step [2000/5836], Loss: 0.009062
+Epoch [12/20], Step [2100/5836], Loss: 0.008900
+Epoch [12/20], Step [2200/5836], Loss: 0.006199
+Epoch [12/20], Step [2300/5836], Loss: 0.007930
+Epoch [12/20], Step [2400/5836], Loss: 0.008913
+Epoch [12/20], Step [2500/5836], Loss: 0.008500
+Epoch [12/20], Step [2600/5836], Loss: 0.008898
+Epoch [12/20], Step [2700/5836], Loss: 0.008532
+Epoch [12/20], Step [2800/5836], Loss: 0.006519
+Epoch [12/20], Step [2900/5836], Loss: 0.005954
+Epoch [12/20], Step [3000/5836], Loss: 0.006355
+Epoch [12/20], Step [3100/5836], Loss: 0.006301
+Epoch [12/20], Step [3200/5836], Loss: 0.008418
+Epoch [12/20], Step [3300/5836], Loss: 0.006458
+Epoch [12/20], Step [3400/5836], Loss: 0.006203
+Epoch [12/20], Step [3500/5836], Loss: 0.006499
+Epoch [12/20], Step [3600/5836], Loss: 0.006586
+Epoch [12/20], Step [3700/5836], Loss: 0.006310
+Epoch [12/20], Step [3800/5836], Loss: 0.006164
+Epoch [12/20], Step [3900/5836], Loss: 0.006550
+Epoch [12/20], Step [4000/5836], Loss: 0.006763
+Epoch [12/20], Step [4100/5836], Loss: 0.008330
+Epoch [12/20], Step [4200/5836], Loss: 0.007972
+Epoch [12/20], Step [4300/5836], Loss: 0.006364
+Epoch [12/20], Step [4400/5836], Loss: 0.008325
+Epoch [12/20], Step [4500/5836], Loss: 0.006231
+Epoch [12/20], Step [4600/5836], Loss: 0.006354
+Epoch [12/20], Step [4700/5836], Loss: 0.006618
+Epoch [12/20], Step [4800/5836], Loss: 0.006458
+Epoch [12/20], Step [4900/5836], Loss: 0.006436
+Epoch [12/20], Step [5000/5836], Loss: 0.006282
+Epoch [12/20], Step [5100/5836], Loss: 0.008149
+Epoch [12/20], Step [5200/5836], Loss: 0.006289
+Epoch [12/20], Step [5300/5836], Loss: 0.006546
+Epoch [12/20], Step [5400/5836], Loss: 0.005930
+Epoch [12/20], Step [5500/5836], Loss: 0.009001
+Epoch [12/20], Step [5600/5836], Loss: 0.005992
+Epoch [12/20], Step [5700/5836], Loss: 0.009316
+Epoch [12/20], Step [5800/5836], Loss: 0.008325
+Running epoch 12...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_12.ckpt ---
+Avg Latency: 192.73 ms (±5.44)
+Avg Z500 RMSE: 37.35 m^2/s^2
+Avg T850 RMSE: 0.53 K
+Avg Z500 ACC:  0.9994
+Epoch [13/20], Step [0/5836], Loss: 0.006429
+Epoch [13/20], Step [100/5836], Loss: 0.006207
+Epoch [13/20], Step [200/5836], Loss: 0.006409
+Epoch [13/20], Step [300/5836], Loss: 0.006657
+Epoch [13/20], Step [400/5836], Loss: 0.006336
+Epoch [13/20], Step [500/5836], Loss: 0.006448
+Epoch [13/20], Step [600/5836], Loss: 0.006357
+Epoch [13/20], Step [700/5836], Loss: 0.006167
+Epoch [13/20], Step [800/5836], Loss: 0.006501
+Epoch [13/20], Step [900/5836], Loss: 0.006635
+Epoch [13/20], Step [1000/5836], Loss: 0.008819
+Epoch [13/20], Step [1100/5836], Loss: 0.008485
+Epoch [13/20], Step [1200/5836], Loss: 0.006503
+Epoch [13/20], Step [1300/5836], Loss: 0.006266
+Epoch [13/20], Step [1400/5836], Loss: 0.008761
+Epoch [13/20], Step [1500/5836], Loss: 0.008318
+Epoch [13/20], Step [1600/5836], Loss: 0.006318
+Epoch [13/20], Step [1700/5836], Loss: 0.008604
+Epoch [13/20], Step [1800/5836], Loss: 0.008232
+Epoch [13/20], Step [1900/5836], Loss: 0.006197
+Epoch [13/20], Step [2000/5836], Loss: 0.008209
+Epoch [13/20], Step [2100/5836], Loss: 0.008318
+Epoch [13/20], Step [2200/5836], Loss: 0.008118
+Epoch [13/20], Step [2300/5836], Loss: 0.006866
+Epoch [13/20], Step [2400/5836], Loss: 0.006494
+Epoch [13/20], Step [2500/5836], Loss: 0.008208
+Epoch [13/20], Step [2600/5836], Loss: 0.006434
+Epoch [13/20], Step [2700/5836], Loss: 0.006025
+Epoch [13/20], Step [2800/5836], Loss: 0.008241
+Epoch [13/20], Step [2900/5836], Loss: 0.008525
+Epoch [13/20], Step [3000/5836], Loss: 0.006896
+Epoch [13/20], Step [3100/5836], Loss: 0.008196
+Epoch [13/20], Step [3200/5836], Loss: 0.008553
+Epoch [13/20], Step [3300/5836], Loss: 0.006531
+Epoch [13/20], Step [3400/5836], Loss: 0.008325
+Epoch [13/20], Step [3500/5836], Loss: 0.006242
+Epoch [13/20], Step [3600/5836], Loss: 0.005926
+Epoch [13/20], Step [3700/5836], Loss: 0.006741
+Epoch [13/20], Step [3800/5836], Loss: 0.008290
+Epoch [13/20], Step [3900/5836], Loss: 0.008379
+Epoch [13/20], Step [4000/5836], Loss: 0.008497
+Epoch [13/20], Step [4100/5836], Loss: 0.008633
+Epoch [13/20], Step [4200/5836], Loss: 0.008951
+Epoch [13/20], Step [4300/5836], Loss: 0.006691
+Epoch [13/20], Step [4400/5836], Loss: 0.008034
+Epoch [13/20], Step [4500/5836], Loss: 0.006851
+Epoch [13/20], Step [4600/5836], Loss: 0.008309
+Epoch [13/20], Step [4700/5836], Loss: 0.008628
+Epoch [13/20], Step [4800/5836], Loss: 0.008316
+Epoch [13/20], Step [4900/5836], Loss: 0.008286
+Epoch [13/20], Step [5000/5836], Loss: 0.006599
+Epoch [13/20], Step [5100/5836], Loss: 0.008635
+Epoch [13/20], Step [5200/5836], Loss: 0.008309
+Epoch [13/20], Step [5300/5836], Loss: 0.006681
+Epoch [13/20], Step [5400/5836], Loss: 0.008272
+Epoch [13/20], Step [5500/5836], Loss: 0.006787
+Epoch [13/20], Step [5600/5836], Loss: 0.007944
+Epoch [13/20], Step [5700/5836], Loss: 0.006503
+Epoch [13/20], Step [5800/5836], Loss: 0.008377
+Running epoch 13...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_13.ckpt ---
+Avg Latency: 191.76 ms (±2.66)
+Avg Z500 RMSE: 37.28 m^2/s^2
+Avg T850 RMSE: 0.54 K
+Avg Z500 ACC:  0.9994
+Epoch [14/20], Step [0/5836], Loss: 0.006297
+Epoch [14/20], Step [100/5836], Loss: 0.008408
+Epoch [14/20], Step [200/5836], Loss: 0.006360
+Epoch [14/20], Step [300/5836], Loss: 0.008432
+Epoch [14/20], Step [400/5836], Loss: 0.008574
+Epoch [14/20], Step [500/5836], Loss: 0.007918
+Epoch [14/20], Step [600/5836], Loss: 0.006230
+Epoch [14/20], Step [700/5836], Loss: 0.008256
+Epoch [14/20], Step [800/5836], Loss: 0.007033
+Epoch [14/20], Step [900/5836], Loss: 0.006235
+Epoch [14/20], Step [1000/5836], Loss: 0.006212
+Epoch [14/20], Step [1100/5836], Loss: 0.008560
+Epoch [14/20], Step [1200/5836], Loss: 0.008364
+Epoch [14/20], Step [1300/5836], Loss: 0.006177
+Epoch [14/20], Step [1400/5836], Loss: 0.008717
+Epoch [14/20], Step [1500/5836], Loss: 0.006168
+Epoch [14/20], Step [1600/5836], Loss: 0.006580
+Epoch [14/20], Step [1700/5836], Loss: 0.008285
+Epoch [14/20], Step [1800/5836], Loss: 0.006375
+Epoch [14/20], Step [1900/5836], Loss: 0.008224
+Epoch [14/20], Step [2000/5836], Loss: 0.008906
+Epoch [14/20], Step [2100/5836], Loss: 0.006411
+Epoch [14/20], Step [2200/5836], Loss: 0.008853
+Epoch [14/20], Step [2300/5836], Loss: 0.006727
+Epoch [14/20], Step [2400/5836], Loss: 0.008651
+Epoch [14/20], Step [2500/5836], Loss: 0.006233
+Epoch [14/20], Step [2600/5836], Loss: 0.006613
+Epoch [14/20], Step [2700/5836], Loss: 0.008328
+Epoch [14/20], Step [2800/5836], Loss: 0.008513
+Epoch [14/20], Step [2900/5836], Loss: 0.008871
+Epoch [14/20], Step [3000/5836], Loss: 0.007943
+Epoch [14/20], Step [3100/5836], Loss: 0.008143
+Epoch [14/20], Step [3200/5836], Loss: 0.008918
+Epoch [14/20], Step [3300/5836], Loss: 0.008371
+Epoch [14/20], Step [3400/5836], Loss: 0.006514
+Epoch [14/20], Step [3500/5836], Loss: 0.005813
+Epoch [14/20], Step [3600/5836], Loss: 0.006431
+Epoch [14/20], Step [3700/5836], Loss: 0.008606
+Epoch [14/20], Step [3800/5836], Loss: 0.008668
+Epoch [14/20], Step [3900/5836], Loss: 0.006819
+Epoch [14/20], Step [4000/5836], Loss: 0.006258
+Epoch [14/20], Step [4100/5836], Loss: 0.006635
+Epoch [14/20], Step [4200/5836], Loss: 0.006124
+Epoch [14/20], Step [4300/5836], Loss: 0.006108
+Epoch [14/20], Step [4400/5836], Loss: 0.007044
+Epoch [14/20], Step [4500/5836], Loss: 0.006892
+Epoch [14/20], Step [4600/5836], Loss: 0.006046
+Epoch [14/20], Step [4700/5836], Loss: 0.008566
+Epoch [14/20], Step [4800/5836], Loss: 0.006691
+Epoch [14/20], Step [4900/5836], Loss: 0.008901
+Epoch [14/20], Step [5000/5836], Loss: 0.008128
+Epoch [14/20], Step [5100/5836], Loss: 0.006756
+Epoch [14/20], Step [5200/5836], Loss: 0.006692
+Epoch [14/20], Step [5300/5836], Loss: 0.008709
+Epoch [14/20], Step [5400/5836], Loss: 0.006436
+Epoch [14/20], Step [5500/5836], Loss: 0.008470
+Epoch [14/20], Step [5600/5836], Loss: 0.008043
+Epoch [14/20], Step [5700/5836], Loss: 0.007846
+Epoch [14/20], Step [5800/5836], Loss: 0.006396
+Running epoch 14...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_14.ckpt ---
+Avg Latency: 192.02 ms (±2.46)
+Avg Z500 RMSE: 37.34 m^2/s^2
+Avg T850 RMSE: 0.54 K
+Avg Z500 ACC:  0.9994
+Epoch [15/20], Step [0/5836], Loss: 0.006203
+Epoch [15/20], Step [100/5836], Loss: 0.007980
+Epoch [15/20], Step [200/5836], Loss: 0.006581
+Epoch [15/20], Step [300/5836], Loss: 0.007744
+Epoch [15/20], Step [400/5836], Loss: 0.008897
+Epoch [15/20], Step [500/5836], Loss: 0.006285
+Epoch [15/20], Step [600/5836], Loss: 0.006625
+Epoch [15/20], Step [700/5836], Loss: 0.009126
+Epoch [15/20], Step [800/5836], Loss: 0.008318
+Epoch [15/20], Step [900/5836], Loss: 0.006058
+Epoch [15/20], Step [1000/5836], Loss: 0.006001
+Epoch [15/20], Step [1100/5836], Loss: 0.009080
+Epoch [15/20], Step [1200/5836], Loss: 0.006472
+Epoch [15/20], Step [1300/5836], Loss: 0.006812
+Epoch [15/20], Step [1400/5836], Loss: 0.008442
+Epoch [15/20], Step [1500/5836], Loss: 0.008576
+Epoch [15/20], Step [1600/5836], Loss: 0.008985
+Epoch [15/20], Step [1700/5836], Loss: 0.006284
+Epoch [15/20], Step [1800/5836], Loss: 0.008501
+Epoch [15/20], Step [1900/5836], Loss: 0.006202
+Epoch [15/20], Step [2000/5836], Loss: 0.006126
+Epoch [15/20], Step [2100/5836], Loss: 0.008229
+Epoch [15/20], Step [2200/5836], Loss: 0.008398
+Epoch [15/20], Step [2300/5836], Loss: 0.008853
+Epoch [15/20], Step [2400/5836], Loss: 0.008356
+Epoch [15/20], Step [2500/5836], Loss: 0.006190
+Epoch [15/20], Step [2600/5836], Loss: 0.008477
+Epoch [15/20], Step [2700/5836], Loss: 0.007780
+Epoch [15/20], Step [2800/5836], Loss: 0.008585
+Epoch [15/20], Step [2900/5836], Loss: 0.008613
+Epoch [15/20], Step [3000/5836], Loss: 0.006372
+Epoch [15/20], Step [3100/5836], Loss: 0.006098
+Epoch [15/20], Step [3200/5836], Loss: 0.006612
+Epoch [15/20], Step [3300/5836], Loss: 0.006242
+Epoch [15/20], Step [3400/5836], Loss: 0.006157
+Epoch [15/20], Step [3500/5836], Loss: 0.006453
+Epoch [15/20], Step [3600/5836], Loss: 0.008640
+Epoch [15/20], Step [3700/5836], Loss: 0.008273
+Epoch [15/20], Step [3800/5836], Loss: 0.008323
+Epoch [15/20], Step [3900/5836], Loss: 0.008066
+Epoch [15/20], Step [4000/5836], Loss: 0.006470
+Epoch [15/20], Step [4100/5836], Loss: 0.006231
+Epoch [15/20], Step [4200/5836], Loss: 0.006196
+Epoch [15/20], Step [4300/5836], Loss: 0.008254
+Epoch [15/20], Step [4400/5836], Loss: 0.008287
+Epoch [15/20], Step [4500/5836], Loss: 0.006648
+Epoch [15/20], Step [4600/5836], Loss: 0.008733
+Epoch [15/20], Step [4700/5836], Loss: 0.006469
+Epoch [15/20], Step [4800/5836], Loss: 0.009087
+Epoch [15/20], Step [4900/5836], Loss: 0.008845
+Epoch [15/20], Step [5000/5836], Loss: 0.006260
+Epoch [15/20], Step [5100/5836], Loss: 0.006325
+Epoch [15/20], Step [5200/5836], Loss: 0.008458
+Epoch [15/20], Step [5300/5836], Loss: 0.006508
+Epoch [15/20], Step [5400/5836], Loss: 0.005928
+Epoch [15/20], Step [5500/5836], Loss: 0.006516
+Epoch [15/20], Step [5600/5836], Loss: 0.006331
+Epoch [15/20], Step [5700/5836], Loss: 0.006585
+Epoch [15/20], Step [5800/5836], Loss: 0.008139
+Running epoch 15...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_15.ckpt ---
+Avg Latency: 192.54 ms (±5.68)
+Avg Z500 RMSE: 37.68 m^2/s^2
+Avg T850 RMSE: 0.53 K
+Avg Z500 ACC:  0.9993
+Epoch [16/20], Step [0/5836], Loss: 0.006481
+Epoch [16/20], Step [100/5836], Loss: 0.006395
+Epoch [16/20], Step [200/5836], Loss: 0.006054
+Epoch [16/20], Step [300/5836], Loss: 0.008322
+Epoch [16/20], Step [400/5836], Loss: 0.008321
+Epoch [16/20], Step [500/5836], Loss: 0.008854
+Epoch [16/20], Step [600/5836], Loss: 0.006650
+Epoch [16/20], Step [700/5836], Loss: 0.006631
+Epoch [16/20], Step [800/5836], Loss: 0.006856
+Epoch [16/20], Step [900/5836], Loss: 0.008345
+Epoch [16/20], Step [1000/5836], Loss: 0.006743
+Epoch [16/20], Step [1100/5836], Loss: 0.006372
+Epoch [16/20], Step [1200/5836], Loss: 0.007774
+Epoch [16/20], Step [1300/5836], Loss: 0.006194
+Epoch [16/20], Step [1400/5836], Loss: 0.008372
+Epoch [16/20], Step [1500/5836], Loss: 0.006248
+Epoch [16/20], Step [1600/5836], Loss: 0.008548
+Epoch [16/20], Step [1700/5836], Loss: 0.008298
+Epoch [16/20], Step [1800/5836], Loss: 0.008413
+Epoch [16/20], Step [1900/5836], Loss: 0.008175
+Epoch [16/20], Step [2000/5836], Loss: 0.008551
+Epoch [16/20], Step [2100/5836], Loss: 0.008395
+Epoch [16/20], Step [2200/5836], Loss: 0.006472
+Epoch [16/20], Step [2300/5836], Loss: 0.008447
+Epoch [16/20], Step [2400/5836], Loss: 0.008586
+Epoch [16/20], Step [2500/5836], Loss: 0.008081
+Epoch [16/20], Step [2600/5836], Loss: 0.008392
+Epoch [16/20], Step [2700/5836], Loss: 0.008325
+Epoch [16/20], Step [2800/5836], Loss: 0.008046
+Epoch [16/20], Step [2900/5836], Loss: 0.006613
+Epoch [16/20], Step [3000/5836], Loss: 0.006223
+Epoch [16/20], Step [3100/5836], Loss: 0.006468
+Epoch [16/20], Step [3200/5836], Loss: 0.008240
+Epoch [16/20], Step [3300/5836], Loss: 0.006373
+Epoch [16/20], Step [3400/5836], Loss: 0.008216
+Epoch [16/20], Step [3500/5836], Loss: 0.006355
+Epoch [16/20], Step [3600/5836], Loss: 0.008997
+Epoch [16/20], Step [3700/5836], Loss: 0.006481
+Epoch [16/20], Step [3800/5836], Loss: 0.005826
+Epoch [16/20], Step [3900/5836], Loss: 0.006888
+Epoch [16/20], Step [4000/5836], Loss: 0.008316
+Epoch [16/20], Step [4100/5836], Loss: 0.005918
+Epoch [16/20], Step [4200/5836], Loss: 0.008124
+Epoch [16/20], Step [4300/5836], Loss: 0.006289
+Epoch [16/20], Step [4400/5836], Loss: 0.006769
+Epoch [16/20], Step [4500/5836], Loss: 0.008749
+Epoch [16/20], Step [4600/5836], Loss: 0.009306
+Epoch [16/20], Step [4700/5836], Loss: 0.006270
+Epoch [16/20], Step [4800/5836], Loss: 0.008599
+Epoch [16/20], Step [4900/5836], Loss: 0.008069
+Epoch [16/20], Step [5000/5836], Loss: 0.008105
+Epoch [16/20], Step [5100/5836], Loss: 0.008126
+Epoch [16/20], Step [5200/5836], Loss: 0.006413
+Epoch [16/20], Step [5300/5836], Loss: 0.008208
+Epoch [16/20], Step [5400/5836], Loss: 0.006537
+Epoch [16/20], Step [5500/5836], Loss: 0.006316
+Epoch [16/20], Step [5600/5836], Loss: 0.008998
+Epoch [16/20], Step [5700/5836], Loss: 0.008251
+Epoch [16/20], Step [5800/5836], Loss: 0.008407
+Running epoch 16...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_16.ckpt ---
+Avg Latency: 193.38 ms (±5.26)
+Avg Z500 RMSE: 37.20 m^2/s^2
+Avg T850 RMSE: 0.53 K
+Avg Z500 ACC:  0.9994
+Epoch [17/20], Step [0/5836], Loss: 0.008158
+Epoch [17/20], Step [100/5836], Loss: 0.008254
+Epoch [17/20], Step [200/5836], Loss: 0.006601
+Epoch [17/20], Step [300/5836], Loss: 0.006221
+Epoch [17/20], Step [400/5836], Loss: 0.006299
+Epoch [17/20], Step [500/5836], Loss: 0.006375
+Epoch [17/20], Step [600/5836], Loss: 0.008182
+Epoch [17/20], Step [700/5836], Loss: 0.006349
+Epoch [17/20], Step [800/5836], Loss: 0.008490
+Epoch [17/20], Step [900/5836], Loss: 0.008272
+Epoch [17/20], Step [1000/5836], Loss: 0.008307
+Epoch [17/20], Step [1100/5836], Loss: 0.006422
+Epoch [17/20], Step [1200/5836], Loss: 0.006277
+Epoch [17/20], Step [1300/5836], Loss: 0.008746
+Epoch [17/20], Step [1400/5836], Loss: 0.006294
+Epoch [17/20], Step [1500/5836], Loss: 0.006434
+Epoch [17/20], Step [1600/5836], Loss: 0.006260
+Epoch [17/20], Step [1700/5836], Loss: 0.008137
+Epoch [17/20], Step [1800/5836], Loss: 0.008217
+Epoch [17/20], Step [1900/5836], Loss: 0.008306
+Epoch [17/20], Step [2000/5836], Loss: 0.006714
+Epoch [17/20], Step [2100/5836], Loss: 0.008245
+Epoch [17/20], Step [2200/5836], Loss: 0.006819
+Epoch [17/20], Step [2300/5836], Loss: 0.006392
+Epoch [17/20], Step [2400/5836], Loss: 0.006818
+Epoch [17/20], Step [2500/5836], Loss: 0.008364
+Epoch [17/20], Step [2600/5836], Loss: 0.006841
+Epoch [17/20], Step [2700/5836], Loss: 0.008157
+Epoch [17/20], Step [2800/5836], Loss: 0.007989
+Epoch [17/20], Step [2900/5836], Loss: 0.006480
+Epoch [17/20], Step [3000/5836], Loss: 0.008590
+Epoch [17/20], Step [3100/5836], Loss: 0.008243
+Epoch [17/20], Step [3200/5836], Loss: 0.006408
+Epoch [17/20], Step [3300/5836], Loss: 0.006618
+Epoch [17/20], Step [3400/5836], Loss: 0.006786
+Epoch [17/20], Step [3500/5836], Loss: 0.008441
+Epoch [17/20], Step [3600/5836], Loss: 0.006356
+Epoch [17/20], Step [3700/5836], Loss: 0.008630
+Epoch [17/20], Step [3800/5836], Loss: 0.006701
+Epoch [17/20], Step [3900/5836], Loss: 0.008371
+Epoch [17/20], Step [4000/5836], Loss: 0.006642
+Epoch [17/20], Step [4100/5836], Loss: 0.006615
+Epoch [17/20], Step [4200/5836], Loss: 0.006377
+Epoch [17/20], Step [4300/5836], Loss: 0.008870
+Epoch [17/20], Step [4400/5836], Loss: 0.008117
+Epoch [17/20], Step [4500/5836], Loss: 0.007980
+Epoch [17/20], Step [4600/5836], Loss: 0.006028
+Epoch [17/20], Step [4700/5836], Loss: 0.006040
+Epoch [17/20], Step [4800/5836], Loss: 0.008704
+Epoch [17/20], Step [4900/5836], Loss: 0.008885
+Epoch [17/20], Step [5000/5836], Loss: 0.008488
+Epoch [17/20], Step [5100/5836], Loss: 0.006317
+Epoch [17/20], Step [5200/5836], Loss: 0.006843
+Epoch [17/20], Step [5300/5836], Loss: 0.006266
+Epoch [17/20], Step [5400/5836], Loss: 0.006203
+Epoch [17/20], Step [5500/5836], Loss: 0.008077
+Epoch [17/20], Step [5600/5836], Loss: 0.006647
+Epoch [17/20], Step [5700/5836], Loss: 0.008687
+Epoch [17/20], Step [5800/5836], Loss: 0.006555
+Running epoch 17...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_17.ckpt ---
+Avg Latency: 192.75 ms (±6.17)
+Avg Z500 RMSE: 37.28 m^2/s^2
+Avg T850 RMSE: 0.53 K
+Avg Z500 ACC:  0.9994
+Epoch [18/20], Step [0/5836], Loss: 0.008233
+Epoch [18/20], Step [100/5836], Loss: 0.008316
+Epoch [18/20], Step [200/5836], Loss: 0.006187
+Epoch [18/20], Step [300/5836], Loss: 0.006496
+Epoch [18/20], Step [400/5836], Loss: 0.008117
+Epoch [18/20], Step [500/5836], Loss: 0.008296
+Epoch [18/20], Step [600/5836], Loss: 0.008196
+Epoch [18/20], Step [700/5836], Loss: 0.006795
+Epoch [18/20], Step [800/5836], Loss: 0.008715
+Epoch [18/20], Step [900/5836], Loss: 0.005926
+Epoch [18/20], Step [1000/5836], Loss: 0.008755
+Epoch [18/20], Step [1100/5836], Loss: 0.008312
+Epoch [18/20], Step [1200/5836], Loss: 0.008178
+Epoch [18/20], Step [1300/5836], Loss: 0.006679
+Epoch [18/20], Step [1400/5836], Loss: 0.006208
+Epoch [18/20], Step [1500/5836], Loss: 0.008279
+Epoch [18/20], Step [1600/5836], Loss: 0.006663
+Epoch [18/20], Step [1700/5836], Loss: 0.006523
+Epoch [18/20], Step [1800/5836], Loss: 0.009043
+Epoch [18/20], Step [1900/5836], Loss: 0.008081
+Epoch [18/20], Step [2000/5836], Loss: 0.007992
+Epoch [18/20], Step [2100/5836], Loss: 0.008412
+Epoch [18/20], Step [2200/5836], Loss: 0.006601
+Epoch [18/20], Step [2300/5836], Loss: 0.006835
+Epoch [18/20], Step [2400/5836], Loss: 0.006618
+Epoch [18/20], Step [2500/5836], Loss: 0.006286
+Epoch [18/20], Step [2600/5836], Loss: 0.006902
+Epoch [18/20], Step [2700/5836], Loss: 0.006547
+Epoch [18/20], Step [2800/5836], Loss: 0.006475
+Epoch [18/20], Step [2900/5836], Loss: 0.007980
+Epoch [18/20], Step [3000/5836], Loss: 0.006455
+Epoch [18/20], Step [3100/5836], Loss: 0.008108
+Epoch [18/20], Step [3200/5836], Loss: 0.006488
+Epoch [18/20], Step [3300/5836], Loss: 0.008037
+Epoch [18/20], Step [3400/5836], Loss: 0.006219
+Epoch [18/20], Step [3500/5836], Loss: 0.006279
+Epoch [18/20], Step [3600/5836], Loss: 0.006206
+Epoch [18/20], Step [3700/5836], Loss: 0.008409
+Epoch [18/20], Step [3800/5836], Loss: 0.008405
+Epoch [18/20], Step [3900/5836], Loss: 0.006406
+Epoch [18/20], Step [4000/5836], Loss: 0.006132
+Epoch [18/20], Step [4100/5836], Loss: 0.008721
+Epoch [18/20], Step [4200/5836], Loss: 0.009115
+Epoch [18/20], Step [4300/5836], Loss: 0.008942
+Epoch [18/20], Step [4400/5836], Loss: 0.006775
+Epoch [18/20], Step [4500/5836], Loss: 0.006200
+Epoch [18/20], Step [4600/5836], Loss: 0.008538
+Epoch [18/20], Step [4700/5836], Loss: 0.008412
+Epoch [18/20], Step [4800/5836], Loss: 0.008366
+Epoch [18/20], Step [4900/5836], Loss: 0.006022
+Epoch [18/20], Step [5000/5836], Loss: 0.008191
+Epoch [18/20], Step [5100/5836], Loss: 0.008687
+Epoch [18/20], Step [5200/5836], Loss: 0.007737
+Epoch [18/20], Step [5300/5836], Loss: 0.008513
+Epoch [18/20], Step [5400/5836], Loss: 0.008416
+Epoch [18/20], Step [5500/5836], Loss: 0.006131
+Epoch [18/20], Step [5600/5836], Loss: 0.006381
+Epoch [18/20], Step [5700/5836], Loss: 0.006440
+Epoch [18/20], Step [5800/5836], Loss: 0.006313
+Running epoch 18...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_18.ckpt ---
+Avg Latency: 193.21 ms (±7.01)
+Avg Z500 RMSE: 37.17 m^2/s^2
+Avg T850 RMSE: 0.53 K
+Avg Z500 ACC:  0.9994
+Epoch [19/20], Step [0/5836], Loss: 0.008258
+Epoch [19/20], Step [100/5836], Loss: 0.006592
+Epoch [19/20], Step [200/5836], Loss: 0.007756
+Epoch [19/20], Step [300/5836], Loss: 0.006263
+Epoch [19/20], Step [400/5836], Loss: 0.007964
+Epoch [19/20], Step [500/5836], Loss: 0.006306
+Epoch [19/20], Step [600/5836], Loss: 0.006294
+Epoch [19/20], Step [700/5836], Loss: 0.006676
+Epoch [19/20], Step [800/5836], Loss: 0.008914
+Epoch [19/20], Step [900/5836], Loss: 0.008457
+Epoch [19/20], Step [1000/5836], Loss: 0.006306
+Epoch [19/20], Step [1100/5836], Loss: 0.008227
+Epoch [19/20], Step [1200/5836], Loss: 0.008575
+Epoch [19/20], Step [1300/5836], Loss: 0.006350
+Epoch [19/20], Step [1400/5836], Loss: 0.006457
+Epoch [19/20], Step [1500/5836], Loss: 0.008319
+Epoch [19/20], Step [1600/5836], Loss: 0.009160
+Epoch [19/20], Step [1700/5836], Loss: 0.006016
+Epoch [19/20], Step [1800/5836], Loss: 0.006354
+Epoch [19/20], Step [1900/5836], Loss: 0.008186
+Epoch [19/20], Step [2000/5836], Loss: 0.008619
+Epoch [19/20], Step [2100/5836], Loss: 0.006412
+Epoch [19/20], Step [2200/5836], Loss: 0.006430
+Epoch [19/20], Step [2300/5836], Loss: 0.008243
+Epoch [19/20], Step [2400/5836], Loss: 0.008024
+Epoch [19/20], Step [2500/5836], Loss: 0.006441
+Epoch [19/20], Step [2600/5836], Loss: 0.008097
+Epoch [19/20], Step [2700/5836], Loss: 0.008248
+Epoch [19/20], Step [2800/5836], Loss: 0.006471
+Epoch [19/20], Step [2900/5836], Loss: 0.006415
+Epoch [19/20], Step [3000/5836], Loss: 0.008780
+Epoch [19/20], Step [3100/5836], Loss: 0.008148
+Epoch [19/20], Step [3200/5836], Loss: 0.008244
+Epoch [19/20], Step [3300/5836], Loss: 0.005982
+Epoch [19/20], Step [3400/5836], Loss: 0.006648
+Epoch [19/20], Step [3500/5836], Loss: 0.008494
+Epoch [19/20], Step [3600/5836], Loss: 0.006351
+Epoch [19/20], Step [3700/5836], Loss: 0.006638
+Epoch [19/20], Step [3800/5836], Loss: 0.008059
+Epoch [19/20], Step [3900/5836], Loss: 0.006664
+Epoch [19/20], Step [4000/5836], Loss: 0.008685
+Epoch [19/20], Step [4100/5836], Loss: 0.008113
+Epoch [19/20], Step [4200/5836], Loss: 0.008019
+Epoch [19/20], Step [4300/5836], Loss: 0.005929
+Epoch [19/20], Step [4400/5836], Loss: 0.006096
+Epoch [19/20], Step [4500/5836], Loss: 0.008537
+Epoch [19/20], Step [4600/5836], Loss: 0.008645
+Epoch [19/20], Step [4700/5836], Loss: 0.006349
+Epoch [19/20], Step [4800/5836], Loss: 0.006501
+Epoch [19/20], Step [4900/5836], Loss: 0.006694
+Epoch [19/20], Step [5000/5836], Loss: 0.008037
+Epoch [19/20], Step [5100/5836], Loss: 0.006051
+Epoch [19/20], Step [5200/5836], Loss: 0.006329
+Epoch [19/20], Step [5300/5836], Loss: 0.006121
+Epoch [19/20], Step [5400/5836], Loss: 0.007622
+Epoch [19/20], Step [5500/5836], Loss: 0.008320
+Epoch [19/20], Step [5600/5836], Loss: 0.008692
+Epoch [19/20], Step [5700/5836], Loss: 0.008341
+Epoch [19/20], Step [5800/5836], Loss: 0.006564
+Running epoch 19...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_19.ckpt ---
+Avg Latency: 193.43 ms (±5.65)
+Avg Z500 RMSE: 37.11 m^2/s^2
+Avg T850 RMSE: 0.53 K
+Avg Z500 ACC:  0.9994
+Epoch [20/20], Step [0/5836], Loss: 0.008231
+Epoch [20/20], Step [100/5836], Loss: 0.006350
+Epoch [20/20], Step [200/5836], Loss: 0.007802
+Epoch [20/20], Step [300/5836], Loss: 0.008130
+Epoch [20/20], Step [400/5836], Loss: 0.008205
+Epoch [20/20], Step [500/5836], Loss: 0.006415
+Epoch [20/20], Step [600/5836], Loss: 0.007901
+Epoch [20/20], Step [700/5836], Loss: 0.008067
+Epoch [20/20], Step [800/5836], Loss: 0.008803
+Epoch [20/20], Step [900/5836], Loss: 0.006305
+Epoch [20/20], Step [1000/5836], Loss: 0.006560
+Epoch [20/20], Step [1100/5836], Loss: 0.006134
+Epoch [20/20], Step [1200/5836], Loss: 0.008555
+Epoch [20/20], Step [1300/5836], Loss: 0.006257
+Epoch [20/20], Step [1400/5836], Loss: 0.006172
+Epoch [20/20], Step [1500/5836], Loss: 0.006385
+Epoch [20/20], Step [1600/5836], Loss: 0.006702
+Epoch [20/20], Step [1700/5836], Loss: 0.007463
+Epoch [20/20], Step [1800/5836], Loss: 0.008251
+Epoch [20/20], Step [1900/5836], Loss: 0.008115
+Epoch [20/20], Step [2000/5836], Loss: 0.006024
+Epoch [20/20], Step [2100/5836], Loss: 0.007951
+Epoch [20/20], Step [2200/5836], Loss: 0.006879
+Epoch [20/20], Step [2300/5836], Loss: 0.008537
+Epoch [20/20], Step [2400/5836], Loss: 0.006364
+Epoch [20/20], Step [2500/5836], Loss: 0.008304
+Epoch [20/20], Step [2600/5836], Loss: 0.006326
+Epoch [20/20], Step [2700/5836], Loss: 0.008071
+Epoch [20/20], Step [2800/5836], Loss: 0.009020
+Epoch [20/20], Step [2900/5836], Loss: 0.008766
+Epoch [20/20], Step [3000/5836], Loss: 0.006346
+Epoch [20/20], Step [3100/5836], Loss: 0.008502
+Epoch [20/20], Step [3200/5836], Loss: 0.008248
+Epoch [20/20], Step [3300/5836], Loss: 0.008264
+Epoch [20/20], Step [3400/5836], Loss: 0.008332
+Epoch [20/20], Step [3500/5836], Loss: 0.007839
+Epoch [20/20], Step [3600/5836], Loss: 0.008517
+Epoch [20/20], Step [3700/5836], Loss: 0.008026
+Epoch [20/20], Step [3800/5836], Loss: 0.008163
+Epoch [20/20], Step [3900/5836], Loss: 0.006342
+Epoch [20/20], Step [4000/5836], Loss: 0.007974
+Epoch [20/20], Step [4100/5836], Loss: 0.006301
+Epoch [20/20], Step [4200/5836], Loss: 0.006442
+Epoch [20/20], Step [4300/5836], Loss: 0.008357
+Epoch [20/20], Step [4400/5836], Loss: 0.008360
+Epoch [20/20], Step [4500/5836], Loss: 0.008279
+Epoch [20/20], Step [4600/5836], Loss: 0.006006
+Epoch [20/20], Step [4700/5836], Loss: 0.006203
+Epoch [20/20], Step [4800/5836], Loss: 0.006618
+Epoch [20/20], Step [4900/5836], Loss: 0.008306
+Epoch [20/20], Step [5000/5836], Loss: 0.008880
+Epoch [20/20], Step [5100/5836], Loss: 0.008246
+Epoch [20/20], Step [5200/5836], Loss: 0.008298
+Epoch [20/20], Step [5300/5836], Loss: 0.008070
+Epoch [20/20], Step [5400/5836], Loss: 0.006192
+Epoch [20/20], Step [5500/5836], Loss: 0.006486
+Epoch [20/20], Step [5600/5836], Loss: 0.006020
+Epoch [20/20], Step [5700/5836], Loss: 0.007800
+Epoch [20/20], Step [5800/5836], Loss: 0.006210
+Running epoch 20...
+Dept Inside AFNONet: 9
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_3_layer/pruned_3_layer_epoch_20.ckpt ---
+Avg Latency: 170.19 ms (±3.04)
+Avg Z500 RMSE: 36.97 m^2/s^2
+Avg T850 RMSE: 0.53 K
+Avg Z500 ACC:  0.9994
+
+==================================================
+Starting fine-tuning for pruned_6_layer (Depth: 6)
+==================================================
+Dept Inside AFNONet: 6
+Starting Fine-Tuning...
+Epoch [1/20], Step [0/5836], Loss: 0.355245
+Epoch [1/20], Step [100/5836], Loss: 0.020349
+Epoch [1/20], Step [200/5836], Loss: 0.016986
+Epoch [1/20], Step [300/5836], Loss: 0.016566
+Epoch [1/20], Step [400/5836], Loss: 0.017245
+Epoch [1/20], Step [500/5836], Loss: 0.013679
+Epoch [1/20], Step [600/5836], Loss: 0.013501
+Epoch [1/20], Step [700/5836], Loss: 0.015725
+Epoch [1/20], Step [800/5836], Loss: 0.015599
+Epoch [1/20], Step [900/5836], Loss: 0.012969
+Epoch [1/20], Step [1000/5836], Loss: 0.013316
+Epoch [1/20], Step [1100/5836], Loss: 0.012318
+Epoch [1/20], Step [1200/5836], Loss: 0.014331
+Epoch [1/20], Step [1300/5836], Loss: 0.012012
+Epoch [1/20], Step [1400/5836], Loss: 0.014516
+Epoch [1/20], Step [1500/5836], Loss: 0.012516
+Epoch [1/20], Step [1600/5836], Loss: 0.012572
+Epoch [1/20], Step [1700/5836], Loss: 0.012966
+Epoch [1/20], Step [1800/5836], Loss: 0.012776
+Epoch [1/20], Step [1900/5836], Loss: 0.012668
+Epoch [1/20], Step [2000/5836], Loss: 0.010754
+Epoch [1/20], Step [2100/5836], Loss: 0.011053
+Epoch [1/20], Step [2200/5836], Loss: 0.011282
+Epoch [1/20], Step [2300/5836], Loss: 0.010710
+Epoch [1/20], Step [2400/5836], Loss: 0.011677
+Epoch [1/20], Step [2500/5836], Loss: 0.013534
+Epoch [1/20], Step [2600/5836], Loss: 0.011177
+Epoch [1/20], Step [2700/5836], Loss: 0.011026
+Epoch [1/20], Step [2800/5836], Loss: 0.012420
+Epoch [1/20], Step [2900/5836], Loss: 0.011173
+Epoch [1/20], Step [3000/5836], Loss: 0.011136
+Epoch [1/20], Step [3100/5836], Loss: 0.010976
+Epoch [1/20], Step [3200/5836], Loss: 0.011200
+Epoch [1/20], Step [3300/5836], Loss: 0.013457
+Epoch [1/20], Step [3400/5836], Loss: 0.011281
+Epoch [1/20], Step [3500/5836], Loss: 0.010850
+Epoch [1/20], Step [3600/5836], Loss: 0.012885
+Epoch [1/20], Step [3700/5836], Loss: 0.013289
+Epoch [1/20], Step [3800/5836], Loss: 0.010967
+Epoch [1/20], Step [3900/5836], Loss: 0.010820
+Epoch [1/20], Step [4000/5836], Loss: 0.012639
+Epoch [1/20], Step [4100/5836], Loss: 0.012367
+Epoch [1/20], Step [4200/5836], Loss: 0.012765
+Epoch [1/20], Step [4300/5836], Loss: 0.012458
+Epoch [1/20], Step [4400/5836], Loss: 0.010745
+Epoch [1/20], Step [4500/5836], Loss: 0.012317
+Epoch [1/20], Step [4600/5836], Loss: 0.010366
+Epoch [1/20], Step [4700/5836], Loss: 0.010251
+Epoch [1/20], Step [4800/5836], Loss: 0.010312
+Epoch [1/20], Step [4900/5836], Loss: 0.013315
+Epoch [1/20], Step [5000/5836], Loss: 0.012530
+Epoch [1/20], Step [5100/5836], Loss: 0.012061
+Epoch [1/20], Step [5200/5836], Loss: 0.014338
+Epoch [1/20], Step [5300/5836], Loss: 0.012174
+Epoch [1/20], Step [5400/5836], Loss: 0.012427
+Epoch [1/20], Step [5500/5836], Loss: 0.012060
+Epoch [1/20], Step [5600/5836], Loss: 0.009493
+Epoch [1/20], Step [5700/5836], Loss: 0.010060
+Epoch [1/20], Step [5800/5836], Loss: 0.009786
+Running epoch 1...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_1.ckpt ---
+Avg Latency: 114.56 ms (±3.23)
+Avg Z500 RMSE: 56.50 m^2/s^2
+Avg T850 RMSE: 0.66 K
+Avg Z500 ACC:  0.9985
+Epoch [2/20], Step [0/5836], Loss: 0.010219
+Epoch [2/20], Step [100/5836], Loss: 0.010062
+Epoch [2/20], Step [200/5836], Loss: 0.012283
+Epoch [2/20], Step [300/5836], Loss: 0.011892
+Epoch [2/20], Step [400/5836], Loss: 0.009943
+Epoch [2/20], Step [500/5836], Loss: 0.012588
+Epoch [2/20], Step [600/5836], Loss: 0.011899
+Epoch [2/20], Step [700/5836], Loss: 0.012441
+Epoch [2/20], Step [800/5836], Loss: 0.011578
+Epoch [2/20], Step [900/5836], Loss: 0.011123
+Epoch [2/20], Step [1000/5836], Loss: 0.011468
+Epoch [2/20], Step [1100/5836], Loss: 0.009435
+Epoch [2/20], Step [1200/5836], Loss: 0.009223
+Epoch [2/20], Step [1300/5836], Loss: 0.009541
+Epoch [2/20], Step [1400/5836], Loss: 0.009995
+Epoch [2/20], Step [1500/5836], Loss: 0.009110
+Epoch [2/20], Step [1600/5836], Loss: 0.011531
+Epoch [2/20], Step [1700/5836], Loss: 0.010833
+Epoch [2/20], Step [1800/5836], Loss: 0.009958
+Epoch [2/20], Step [1900/5836], Loss: 0.011629
+Epoch [2/20], Step [2000/5836], Loss: 0.010022
+Epoch [2/20], Step [2100/5836], Loss: 0.012656
+Epoch [2/20], Step [2200/5836], Loss: 0.010670
+Epoch [2/20], Step [2300/5836], Loss: 0.010044
+Epoch [2/20], Step [2400/5836], Loss: 0.012150
+Epoch [2/20], Step [2500/5836], Loss: 0.010211
+Epoch [2/20], Step [2600/5836], Loss: 0.009713
+Epoch [2/20], Step [2700/5836], Loss: 0.009849
+Epoch [2/20], Step [2800/5836], Loss: 0.011574
+Epoch [2/20], Step [2900/5836], Loss: 0.012877
+Epoch [2/20], Step [3000/5836], Loss: 0.012354
+Epoch [2/20], Step [3100/5836], Loss: 0.011316
+Epoch [2/20], Step [3200/5836], Loss: 0.011718
+Epoch [2/20], Step [3300/5836], Loss: 0.011110
+Epoch [2/20], Step [3400/5836], Loss: 0.011286
+Epoch [2/20], Step [3500/5836], Loss: 0.011124
+Epoch [2/20], Step [3600/5836], Loss: 0.011859
+Epoch [2/20], Step [3700/5836], Loss: 0.008977
+Epoch [2/20], Step [3800/5836], Loss: 0.010668
+Epoch [2/20], Step [3900/5836], Loss: 0.009441
+Epoch [2/20], Step [4000/5836], Loss: 0.011712
+Epoch [2/20], Step [4100/5836], Loss: 0.011177
+Epoch [2/20], Step [4200/5836], Loss: 0.009158
+Epoch [2/20], Step [4300/5836], Loss: 0.009455
+Epoch [2/20], Step [4400/5836], Loss: 0.009485
+Epoch [2/20], Step [4500/5836], Loss: 0.011594
+Epoch [2/20], Step [4600/5836], Loss: 0.011739
+Epoch [2/20], Step [4700/5836], Loss: 0.009796
+Epoch [2/20], Step [4800/5836], Loss: 0.011092
+Epoch [2/20], Step [4900/5836], Loss: 0.009601
+Epoch [2/20], Step [5000/5836], Loss: 0.009857
+Epoch [2/20], Step [5100/5836], Loss: 0.009790
+Epoch [2/20], Step [5200/5836], Loss: 0.008919
+Epoch [2/20], Step [5300/5836], Loss: 0.009476
+Epoch [2/20], Step [5400/5836], Loss: 0.012890
+Epoch [2/20], Step [5500/5836], Loss: 0.010569
+Epoch [2/20], Step [5600/5836], Loss: 0.011443
+Epoch [2/20], Step [5700/5836], Loss: 0.011280
+Epoch [2/20], Step [5800/5836], Loss: 0.010148
+Running epoch 2...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_2.ckpt ---
+Avg Latency: 114.84 ms (±2.74)
+Avg Z500 RMSE: 53.42 m^2/s^2
+Avg T850 RMSE: 0.64 K
+Avg Z500 ACC:  0.9987
+Epoch [3/20], Step [0/5836], Loss: 0.009817
+Epoch [3/20], Step [100/5836], Loss: 0.008905
+Epoch [3/20], Step [200/5836], Loss: 0.009609
+Epoch [3/20], Step [300/5836], Loss: 0.011478
+Epoch [3/20], Step [400/5836], Loss: 0.012344
+Epoch [3/20], Step [500/5836], Loss: 0.009331
+Epoch [3/20], Step [600/5836], Loss: 0.011913
+Epoch [3/20], Step [700/5836], Loss: 0.012261
+Epoch [3/20], Step [800/5836], Loss: 0.009260
+Epoch [3/20], Step [900/5836], Loss: 0.009576
+Epoch [3/20], Step [1000/5836], Loss: 0.011471
+Epoch [3/20], Step [1100/5836], Loss: 0.009173
+Epoch [3/20], Step [1200/5836], Loss: 0.011286
+Epoch [3/20], Step [1300/5836], Loss: 0.011450
+Epoch [3/20], Step [1400/5836], Loss: 0.011542
+Epoch [3/20], Step [1500/5836], Loss: 0.009244
+Epoch [3/20], Step [1600/5836], Loss: 0.009217
+Epoch [3/20], Step [1700/5836], Loss: 0.009585
+Epoch [3/20], Step [1800/5836], Loss: 0.008796
+Epoch [3/20], Step [1900/5836], Loss: 0.009543
+Epoch [3/20], Step [2000/5836], Loss: 0.011459
+Epoch [3/20], Step [2100/5836], Loss: 0.011594
+Epoch [3/20], Step [2200/5836], Loss: 0.011276
+Epoch [3/20], Step [2300/5836], Loss: 0.009286
+Epoch [3/20], Step [2400/5836], Loss: 0.008991
+Epoch [3/20], Step [2500/5836], Loss: 0.011223
+Epoch [3/20], Step [2600/5836], Loss: 0.010116
+Epoch [3/20], Step [2700/5836], Loss: 0.008971
+Epoch [3/20], Step [2800/5836], Loss: 0.011315
+Epoch [3/20], Step [2900/5836], Loss: 0.009359
+Epoch [3/20], Step [3000/5836], Loss: 0.010457
+Epoch [3/20], Step [3100/5836], Loss: 0.009225
+Epoch [3/20], Step [3200/5836], Loss: 0.010921
+Epoch [3/20], Step [3300/5836], Loss: 0.008893
+Epoch [3/20], Step [3400/5836], Loss: 0.011467
+Epoch [3/20], Step [3500/5836], Loss: 0.011346
+Epoch [3/20], Step [3600/5836], Loss: 0.009670
+Epoch [3/20], Step [3700/5836], Loss: 0.009483
+Epoch [3/20], Step [3800/5836], Loss: 0.011123
+Epoch [3/20], Step [3900/5836], Loss: 0.011054
+Epoch [3/20], Step [4000/5836], Loss: 0.011787
+Epoch [3/20], Step [4100/5836], Loss: 0.008367
+Epoch [3/20], Step [4200/5836], Loss: 0.011659
+Epoch [3/20], Step [4300/5836], Loss: 0.009376
+Epoch [3/20], Step [4400/5836], Loss: 0.010894
+Epoch [3/20], Step [4500/5836], Loss: 0.011141
+Epoch [3/20], Step [4600/5836], Loss: 0.011367
+Epoch [3/20], Step [4700/5836], Loss: 0.010873
+Epoch [3/20], Step [4800/5836], Loss: 0.010913
+Epoch [3/20], Step [4900/5836], Loss: 0.010406
+Epoch [3/20], Step [5000/5836], Loss: 0.009625
+Epoch [3/20], Step [5100/5836], Loss: 0.011506
+Epoch [3/20], Step [5200/5836], Loss: 0.009354
+Epoch [3/20], Step [5300/5836], Loss: 0.011494
+Epoch [3/20], Step [5400/5836], Loss: 0.011804
+Epoch [3/20], Step [5500/5836], Loss: 0.009040
+Epoch [3/20], Step [5600/5836], Loss: 0.009087
+Epoch [3/20], Step [5700/5836], Loss: 0.008624
+Epoch [3/20], Step [5800/5836], Loss: 0.008955
+Running epoch 3...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_3.ckpt ---
+Avg Latency: 114.87 ms (±3.36)
+Avg Z500 RMSE: 57.64 m^2/s^2
+Avg T850 RMSE: 0.65 K
+Avg Z500 ACC:  0.9985
+Epoch [4/20], Step [0/5836], Loss: 0.010933
+Epoch [4/20], Step [100/5836], Loss: 0.010080
+Epoch [4/20], Step [200/5836], Loss: 0.008804
+Epoch [4/20], Step [300/5836], Loss: 0.011071
+Epoch [4/20], Step [400/5836], Loss: 0.011203
+Epoch [4/20], Step [500/5836], Loss: 0.008835
+Epoch [4/20], Step [600/5836], Loss: 0.010004
+Epoch [4/20], Step [700/5836], Loss: 0.009725
+Epoch [4/20], Step [800/5836], Loss: 0.010950
+Epoch [4/20], Step [900/5836], Loss: 0.009716
+Epoch [4/20], Step [1000/5836], Loss: 0.010629
+Epoch [4/20], Step [1100/5836], Loss: 0.009064
+Epoch [4/20], Step [1200/5836], Loss: 0.009188
+Epoch [4/20], Step [1300/5836], Loss: 0.009642
+Epoch [4/20], Step [1400/5836], Loss: 0.011560
+Epoch [4/20], Step [1500/5836], Loss: 0.010323
+Epoch [4/20], Step [1600/5836], Loss: 0.008486
+Epoch [4/20], Step [1700/5836], Loss: 0.009503
+Epoch [4/20], Step [1800/5836], Loss: 0.011071
+Epoch [4/20], Step [1900/5836], Loss: 0.011215
+Epoch [4/20], Step [2000/5836], Loss: 0.009177
+Epoch [4/20], Step [2100/5836], Loss: 0.008907
+Epoch [4/20], Step [2200/5836], Loss: 0.009021
+Epoch [4/20], Step [2300/5836], Loss: 0.009655
+Epoch [4/20], Step [2400/5836], Loss: 0.011046
+Epoch [4/20], Step [2500/5836], Loss: 0.008639
+Epoch [4/20], Step [2600/5836], Loss: 0.009447
+Epoch [4/20], Step [2700/5836], Loss: 0.011535
+Epoch [4/20], Step [2800/5836], Loss: 0.010985
+Epoch [4/20], Step [2900/5836], Loss: 0.010542
+Epoch [4/20], Step [3000/5836], Loss: 0.011342
+Epoch [4/20], Step [3100/5836], Loss: 0.008952
+Epoch [4/20], Step [3200/5836], Loss: 0.011573
+Epoch [4/20], Step [3300/5836], Loss: 0.010943
+Epoch [4/20], Step [3400/5836], Loss: 0.011154
+Epoch [4/20], Step [3500/5836], Loss: 0.011280
+Epoch [4/20], Step [3600/5836], Loss: 0.011721
+Epoch [4/20], Step [3700/5836], Loss: 0.010217
+Epoch [4/20], Step [3800/5836], Loss: 0.010796
+Epoch [4/20], Step [3900/5836], Loss: 0.011062
+Epoch [4/20], Step [4000/5836], Loss: 0.008449
+Epoch [4/20], Step [4100/5836], Loss: 0.010833
+Epoch [4/20], Step [4200/5836], Loss: 0.008868
+Epoch [4/20], Step [4300/5836], Loss: 0.011079
+Epoch [4/20], Step [4400/5836], Loss: 0.008531
+Epoch [4/20], Step [4500/5836], Loss: 0.009131
+Epoch [4/20], Step [4600/5836], Loss: 0.011014
+Epoch [4/20], Step [4700/5836], Loss: 0.010938
+Epoch [4/20], Step [4800/5836], Loss: 0.010709
+Epoch [4/20], Step [4900/5836], Loss: 0.011453
+Epoch [4/20], Step [5000/5836], Loss: 0.011013
+Epoch [4/20], Step [5100/5836], Loss: 0.010794
+Epoch [4/20], Step [5200/5836], Loss: 0.010584
+Epoch [4/20], Step [5300/5836], Loss: 0.008960
+Epoch [4/20], Step [5400/5836], Loss: 0.009198
+Epoch [4/20], Step [5500/5836], Loss: 0.011413
+Epoch [4/20], Step [5600/5836], Loss: 0.008570
+Epoch [4/20], Step [5700/5836], Loss: 0.010895
+Epoch [4/20], Step [5800/5836], Loss: 0.011497
+Running epoch 4...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_4.ckpt ---
+Avg Latency: 114.66 ms (±1.24)
+Avg Z500 RMSE: 53.23 m^2/s^2
+Avg T850 RMSE: 0.63 K
+Avg Z500 ACC:  0.9987
+Epoch [5/20], Step [0/5836], Loss: 0.009073
+Epoch [5/20], Step [100/5836], Loss: 0.011537
+Epoch [5/20], Step [200/5836], Loss: 0.009198
+Epoch [5/20], Step [300/5836], Loss: 0.009023
+Epoch [5/20], Step [400/5836], Loss: 0.008691
+Epoch [5/20], Step [500/5836], Loss: 0.011003
+Epoch [5/20], Step [600/5836], Loss: 0.009079
+Epoch [5/20], Step [700/5836], Loss: 0.008551
+Epoch [5/20], Step [800/5836], Loss: 0.011123
+Epoch [5/20], Step [900/5836], Loss: 0.009191
+Epoch [5/20], Step [1000/5836], Loss: 0.009165
+Epoch [5/20], Step [1100/5836], Loss: 0.009059
+Epoch [5/20], Step [1200/5836], Loss: 0.008633
+Epoch [5/20], Step [1300/5836], Loss: 0.010714
+Epoch [5/20], Step [1400/5836], Loss: 0.011087
+Epoch [5/20], Step [1500/5836], Loss: 0.010900
+Epoch [5/20], Step [1600/5836], Loss: 0.009171
+Epoch [5/20], Step [1700/5836], Loss: 0.010386
+Epoch [5/20], Step [1800/5836], Loss: 0.008695
+Epoch [5/20], Step [1900/5836], Loss: 0.010376
+Epoch [5/20], Step [2000/5836], Loss: 0.011570
+Epoch [5/20], Step [2100/5836], Loss: 0.010867
+Epoch [5/20], Step [2200/5836], Loss: 0.009602
+Epoch [5/20], Step [2300/5836], Loss: 0.009209
+Epoch [5/20], Step [2400/5836], Loss: 0.011069
+Epoch [5/20], Step [2500/5836], Loss: 0.008510
+Epoch [5/20], Step [2600/5836], Loss: 0.010710
+Epoch [5/20], Step [2700/5836], Loss: 0.010893
+Epoch [5/20], Step [2800/5836], Loss: 0.011307
+Epoch [5/20], Step [2900/5836], Loss: 0.008805
+Epoch [5/20], Step [3000/5836], Loss: 0.010978
+Epoch [5/20], Step [3100/5836], Loss: 0.011398
+Epoch [5/20], Step [3200/5836], Loss: 0.008136
+Epoch [5/20], Step [3300/5836], Loss: 0.011434
+Epoch [5/20], Step [3400/5836], Loss: 0.008054
+Epoch [5/20], Step [3500/5836], Loss: 0.008635
+Epoch [5/20], Step [3600/5836], Loss: 0.010662
+Epoch [5/20], Step [3700/5836], Loss: 0.011312
+Epoch [5/20], Step [3800/5836], Loss: 0.011006
+Epoch [5/20], Step [3900/5836], Loss: 0.008674
+Epoch [5/20], Step [4000/5836], Loss: 0.009070
+Epoch [5/20], Step [4100/5836], Loss: 0.008662
+Epoch [5/20], Step [4200/5836], Loss: 0.009882
+Epoch [5/20], Step [4300/5836], Loss: 0.008772
+Epoch [5/20], Step [4400/5836], Loss: 0.010489
+Epoch [5/20], Step [4500/5836], Loss: 0.008569
+Epoch [5/20], Step [4600/5836], Loss: 0.009557
+Epoch [5/20], Step [4700/5836], Loss: 0.008669
+Epoch [5/20], Step [4800/5836], Loss: 0.008790
+Epoch [5/20], Step [4900/5836], Loss: 0.008646
+Epoch [5/20], Step [5000/5836], Loss: 0.010778
+Epoch [5/20], Step [5100/5836], Loss: 0.010571
+Epoch [5/20], Step [5200/5836], Loss: 0.008537
+Epoch [5/20], Step [5300/5836], Loss: 0.009376
+Epoch [5/20], Step [5400/5836], Loss: 0.010703
+Epoch [5/20], Step [5500/5836], Loss: 0.011304
+Epoch [5/20], Step [5600/5836], Loss: 0.008751
+Epoch [5/20], Step [5700/5836], Loss: 0.008706
+Epoch [5/20], Step [5800/5836], Loss: 0.008575
+Running epoch 5...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_5.ckpt ---
+Avg Latency: 113.85 ms (±1.36)
+Avg Z500 RMSE: 51.81 m^2/s^2
+Avg T850 RMSE: 0.61 K
+Avg Z500 ACC:  0.9988
+Epoch [6/20], Step [0/5836], Loss: 0.010281
+Epoch [6/20], Step [100/5836], Loss: 0.011815
+Epoch [6/20], Step [200/5836], Loss: 0.011345
+Epoch [6/20], Step [300/5836], Loss: 0.009830
+Epoch [6/20], Step [400/5836], Loss: 0.008536
+Epoch [6/20], Step [500/5836], Loss: 0.008469
+Epoch [6/20], Step [600/5836], Loss: 0.008168
+Epoch [6/20], Step [700/5836], Loss: 0.010496
+Epoch [6/20], Step [800/5836], Loss: 0.010760
+Epoch [6/20], Step [900/5836], Loss: 0.010937
+Epoch [6/20], Step [1000/5836], Loss: 0.010746
+Epoch [6/20], Step [1100/5836], Loss: 0.008922
+Epoch [6/20], Step [1200/5836], Loss: 0.011004
+Epoch [6/20], Step [1300/5836], Loss: 0.008583
+Epoch [6/20], Step [1400/5836], Loss: 0.011224
+Epoch [6/20], Step [1500/5836], Loss: 0.010870
+Epoch [6/20], Step [1600/5836], Loss: 0.008457
+Epoch [6/20], Step [1700/5836], Loss: 0.008112
+Epoch [6/20], Step [1800/5836], Loss: 0.010690
+Epoch [6/20], Step [1900/5836], Loss: 0.010383
+Epoch [6/20], Step [2000/5836], Loss: 0.008612
+Epoch [6/20], Step [2100/5836], Loss: 0.008574
+Epoch [6/20], Step [2200/5836], Loss: 0.008435
+Epoch [6/20], Step [2300/5836], Loss: 0.008144
+Epoch [6/20], Step [2400/5836], Loss: 0.008854
+Epoch [6/20], Step [2500/5836], Loss: 0.010583
+Epoch [6/20], Step [2600/5836], Loss: 0.010487
+Epoch [6/20], Step [2700/5836], Loss: 0.008617
+Epoch [6/20], Step [2800/5836], Loss: 0.009642
+Epoch [6/20], Step [2900/5836], Loss: 0.010654
+Epoch [6/20], Step [3000/5836], Loss: 0.011086
+Epoch [6/20], Step [3100/5836], Loss: 0.008687
+Epoch [6/20], Step [3200/5836], Loss: 0.008757
+Epoch [6/20], Step [3300/5836], Loss: 0.008318
+Epoch [6/20], Step [3400/5836], Loss: 0.008422
+Epoch [6/20], Step [3500/5836], Loss: 0.008532
+Epoch [6/20], Step [3600/5836], Loss: 0.011281
+Epoch [6/20], Step [3700/5836], Loss: 0.010718
+Epoch [6/20], Step [3800/5836], Loss: 0.010745
+Epoch [6/20], Step [3900/5836], Loss: 0.010584
+Epoch [6/20], Step [4000/5836], Loss: 0.008478
+Epoch [6/20], Step [4100/5836], Loss: 0.011058
+Epoch [6/20], Step [4200/5836], Loss: 0.009159
+Epoch [6/20], Step [4300/5836], Loss: 0.009910
+Epoch [6/20], Step [4400/5836], Loss: 0.009134
+Epoch [6/20], Step [4500/5836], Loss: 0.007850
+Epoch [6/20], Step [4600/5836], Loss: 0.008422
+Epoch [6/20], Step [4700/5836], Loss: 0.010046
+Epoch [6/20], Step [4800/5836], Loss: 0.007975
+Epoch [6/20], Step [4900/5836], Loss: 0.008295
+Epoch [6/20], Step [5000/5836], Loss: 0.008157
+Epoch [6/20], Step [5100/5836], Loss: 0.010594
+Epoch [6/20], Step [5200/5836], Loss: 0.008675
+Epoch [6/20], Step [5300/5836], Loss: 0.008868
+Epoch [6/20], Step [5400/5836], Loss: 0.008324
+Epoch [6/20], Step [5500/5836], Loss: 0.008786
+Epoch [6/20], Step [5600/5836], Loss: 0.009098
+Epoch [6/20], Step [5700/5836], Loss: 0.011240
+Epoch [6/20], Step [5800/5836], Loss: 0.008258
+Running epoch 6...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_6.ckpt ---
+Avg Latency: 114.62 ms (±2.25)
+Avg Z500 RMSE: 52.58 m^2/s^2
+Avg T850 RMSE: 0.61 K
+Avg Z500 ACC:  0.9987
+Epoch [7/20], Step [0/5836], Loss: 0.008813
+Epoch [7/20], Step [100/5836], Loss: 0.008593
+Epoch [7/20], Step [200/5836], Loss: 0.008372
+Epoch [7/20], Step [300/5836], Loss: 0.010686
+Epoch [7/20], Step [400/5836], Loss: 0.008185
+Epoch [7/20], Step [500/5836], Loss: 0.008724
+Epoch [7/20], Step [600/5836], Loss: 0.008757
+Epoch [7/20], Step [700/5836], Loss: 0.008770
+Epoch [7/20], Step [800/5836], Loss: 0.008785
+Epoch [7/20], Step [900/5836], Loss: 0.008207
+Epoch [7/20], Step [1000/5836], Loss: 0.009043
+Epoch [7/20], Step [1100/5836], Loss: 0.009410
+Epoch [7/20], Step [1200/5836], Loss: 0.010363
+Epoch [7/20], Step [1300/5836], Loss: 0.010639
+Epoch [7/20], Step [1400/5836], Loss: 0.009684
+Epoch [7/20], Step [1500/5836], Loss: 0.010313
+Epoch [7/20], Step [1600/5836], Loss: 0.008718
+Epoch [7/20], Step [1700/5836], Loss: 0.008024
+Epoch [7/20], Step [1800/5836], Loss: 0.010812
+Epoch [7/20], Step [1900/5836], Loss: 0.008688
+Epoch [7/20], Step [2000/5836], Loss: 0.008573
+Epoch [7/20], Step [2100/5836], Loss: 0.008246
+Epoch [7/20], Step [2200/5836], Loss: 0.009157
+Epoch [7/20], Step [2300/5836], Loss: 0.008439
+Epoch [7/20], Step [2400/5836], Loss: 0.008843
+Epoch [7/20], Step [2500/5836], Loss: 0.010721
+Epoch [7/20], Step [2600/5836], Loss: 0.010218
+Epoch [7/20], Step [2700/5836], Loss: 0.008577
+Epoch [7/20], Step [2800/5836], Loss: 0.010692
+Epoch [7/20], Step [2900/5836], Loss: 0.009716
+Epoch [7/20], Step [3000/5836], Loss: 0.010776
+Epoch [7/20], Step [3100/5836], Loss: 0.008610
+Epoch [7/20], Step [3200/5836], Loss: 0.010427
+Epoch [7/20], Step [3300/5836], Loss: 0.010208
+Epoch [7/20], Step [3400/5836], Loss: 0.010690
+Epoch [7/20], Step [3500/5836], Loss: 0.008422
+Epoch [7/20], Step [3600/5836], Loss: 0.010448
+Epoch [7/20], Step [3700/5836], Loss: 0.008457
+Epoch [7/20], Step [3800/5836], Loss: 0.008508
+Epoch [7/20], Step [3900/5836], Loss: 0.011199
+Epoch [7/20], Step [4000/5836], Loss: 0.011004
+Epoch [7/20], Step [4100/5836], Loss: 0.008303
+Epoch [7/20], Step [4200/5836], Loss: 0.010704
+Epoch [7/20], Step [4300/5836], Loss: 0.008526
+Epoch [7/20], Step [4400/5836], Loss: 0.008311
+Epoch [7/20], Step [4500/5836], Loss: 0.008637
+Epoch [7/20], Step [4600/5836], Loss: 0.008565
+Epoch [7/20], Step [4700/5836], Loss: 0.008348
+Epoch [7/20], Step [4800/5836], Loss: 0.009009
+Epoch [7/20], Step [4900/5836], Loss: 0.011267
+Epoch [7/20], Step [5000/5836], Loss: 0.010148
+Epoch [7/20], Step [5100/5836], Loss: 0.008548
+Epoch [7/20], Step [5200/5836], Loss: 0.010393
+Epoch [7/20], Step [5300/5836], Loss: 0.008713
+Epoch [7/20], Step [5400/5836], Loss: 0.010205
+Epoch [7/20], Step [5500/5836], Loss: 0.008678
+Epoch [7/20], Step [5600/5836], Loss: 0.008505
+Epoch [7/20], Step [5700/5836], Loss: 0.007830
+Epoch [7/20], Step [5800/5836], Loss: 0.010540
+Running epoch 7...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_7.ckpt ---
+Avg Latency: 114.08 ms (±2.35)
+Avg Z500 RMSE: 53.01 m^2/s^2
+Avg T850 RMSE: 0.61 K
+Avg Z500 ACC:  0.9987
+Epoch [8/20], Step [0/5836], Loss: 0.010650
+Epoch [8/20], Step [100/5836], Loss: 0.010358
+Epoch [8/20], Step [200/5836], Loss: 0.008541
+Epoch [8/20], Step [300/5836], Loss: 0.008501
+Epoch [8/20], Step [400/5836], Loss: 0.009057
+Epoch [8/20], Step [500/5836], Loss: 0.008738
+Epoch [8/20], Step [600/5836], Loss: 0.010583
+Epoch [8/20], Step [700/5836], Loss: 0.010737
+Epoch [8/20], Step [800/5836], Loss: 0.008284
+Epoch [8/20], Step [900/5836], Loss: 0.010646
+Epoch [8/20], Step [1000/5836], Loss: 0.008347
+Epoch [8/20], Step [1100/5836], Loss: 0.008552
+Epoch [8/20], Step [1200/5836], Loss: 0.010324
+Epoch [8/20], Step [1300/5836], Loss: 0.008599
+Epoch [8/20], Step [1400/5836], Loss: 0.008784
+Epoch [8/20], Step [1500/5836], Loss: 0.010383
+Epoch [8/20], Step [1600/5836], Loss: 0.009308
+Epoch [8/20], Step [1700/5836], Loss: 0.009422
+Epoch [8/20], Step [1800/5836], Loss: 0.010555
+Epoch [8/20], Step [1900/5836], Loss: 0.008478
+Epoch [8/20], Step [2000/5836], Loss: 0.008800
+Epoch [8/20], Step [2100/5836], Loss: 0.008485
+Epoch [8/20], Step [2200/5836], Loss: 0.010924
+Epoch [8/20], Step [2300/5836], Loss: 0.008353
+Epoch [8/20], Step [2400/5836], Loss: 0.008387
+Epoch [8/20], Step [2500/5836], Loss: 0.009488
+Epoch [8/20], Step [2600/5836], Loss: 0.008373
+Epoch [8/20], Step [2700/5836], Loss: 0.010452
+Epoch [8/20], Step [2800/5836], Loss: 0.010192
+Epoch [8/20], Step [2900/5836], Loss: 0.007565
+Epoch [8/20], Step [3000/5836], Loss: 0.011279
+Epoch [8/20], Step [3100/5836], Loss: 0.010497
+Epoch [8/20], Step [3200/5836], Loss: 0.009877
+Epoch [8/20], Step [3300/5836], Loss: 0.009830
+Epoch [8/20], Step [3400/5836], Loss: 0.010019
+Epoch [8/20], Step [3500/5836], Loss: 0.010831
+Epoch [8/20], Step [3600/5836], Loss: 0.009818
+Epoch [8/20], Step [3700/5836], Loss: 0.010756
+Epoch [8/20], Step [3800/5836], Loss: 0.008371
+Epoch [8/20], Step [3900/5836], Loss: 0.010356
+Epoch [8/20], Step [4000/5836], Loss: 0.011152
+Epoch [8/20], Step [4100/5836], Loss: 0.011181
+Epoch [8/20], Step [4200/5836], Loss: 0.009541
+Epoch [8/20], Step [4300/5836], Loss: 0.008571
+Epoch [8/20], Step [4400/5836], Loss: 0.010391
+Epoch [8/20], Step [4500/5836], Loss: 0.008952
+Epoch [8/20], Step [4600/5836], Loss: 0.010643
+Epoch [8/20], Step [4700/5836], Loss: 0.009862
+Epoch [8/20], Step [4800/5836], Loss: 0.008249
+Epoch [8/20], Step [4900/5836], Loss: 0.007723
+Epoch [8/20], Step [5000/5836], Loss: 0.010166
+Epoch [8/20], Step [5100/5836], Loss: 0.008531
+Epoch [8/20], Step [5200/5836], Loss: 0.008404
+Epoch [8/20], Step [5300/5836], Loss: 0.009936
+Epoch [8/20], Step [5400/5836], Loss: 0.008663
+Epoch [8/20], Step [5500/5836], Loss: 0.009583
+Epoch [8/20], Step [5600/5836], Loss: 0.009888
+Epoch [8/20], Step [5700/5836], Loss: 0.008135
+Epoch [8/20], Step [5800/5836], Loss: 0.010592
+Running epoch 8...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_8.ckpt ---
+Avg Latency: 72.92 ms (±0.06)
+Avg Z500 RMSE: 52.99 m^2/s^2
+Avg T850 RMSE: 0.61 K
+Avg Z500 ACC:  0.9987
+Epoch [9/20], Step [0/5836], Loss: 0.008303
+Epoch [9/20], Step [100/5836], Loss: 0.011109
+Epoch [9/20], Step [200/5836], Loss: 0.008105
+Epoch [9/20], Step [300/5836], Loss: 0.008540
+Epoch [9/20], Step [400/5836], Loss: 0.008058
+Epoch [9/20], Step [500/5836], Loss: 0.010099
+Epoch [9/20], Step [600/5836], Loss: 0.010242
+Epoch [9/20], Step [700/5836], Loss: 0.008492
+Epoch [9/20], Step [800/5836], Loss: 0.010713
+Epoch [9/20], Step [900/5836], Loss: 0.009791
+Epoch [9/20], Step [1000/5836], Loss: 0.008416
+Epoch [9/20], Step [1100/5836], Loss: 0.008542
+Epoch [9/20], Step [1200/5836], Loss: 0.008203
+Epoch [9/20], Step [1300/5836], Loss: 0.007887
+Epoch [9/20], Step [1400/5836], Loss: 0.010408
+Epoch [9/20], Step [1500/5836], Loss: 0.008452
+Epoch [9/20], Step [1600/5836], Loss: 0.010810
+Epoch [9/20], Step [1700/5836], Loss: 0.009614
+Epoch [9/20], Step [1800/5836], Loss: 0.010197
+Epoch [9/20], Step [1900/5836], Loss: 0.009952
+Epoch [9/20], Step [2000/5836], Loss: 0.009633
+Epoch [9/20], Step [2100/5836], Loss: 0.010895
+Epoch [9/20], Step [2200/5836], Loss: 0.010847
+Epoch [9/20], Step [2300/5836], Loss: 0.009784
+Epoch [9/20], Step [2400/5836], Loss: 0.010516
+Epoch [9/20], Step [2500/5836], Loss: 0.010861
+Epoch [9/20], Step [2600/5836], Loss: 0.008827
+Epoch [9/20], Step [2700/5836], Loss: 0.010234
+Epoch [9/20], Step [2800/5836], Loss: 0.010242
+Epoch [9/20], Step [2900/5836], Loss: 0.008457
+Epoch [9/20], Step [3000/5836], Loss: 0.010059
+Epoch [9/20], Step [3100/5836], Loss: 0.010656
+Epoch [9/20], Step [3200/5836], Loss: 0.010238
+Epoch [9/20], Step [3300/5836], Loss: 0.010219
+Epoch [9/20], Step [3400/5836], Loss: 0.009949
+Epoch [9/20], Step [3500/5836], Loss: 0.008070
+Epoch [9/20], Step [3600/5836], Loss: 0.009836
+Epoch [9/20], Step [3700/5836], Loss: 0.010312
+Epoch [9/20], Step [3800/5836], Loss: 0.010435
+Epoch [9/20], Step [3900/5836], Loss: 0.008550
+Epoch [9/20], Step [4000/5836], Loss: 0.010378
+Epoch [9/20], Step [4100/5836], Loss: 0.010550
+Epoch [9/20], Step [4200/5836], Loss: 0.008507
+Epoch [9/20], Step [4300/5836], Loss: 0.008937
+Epoch [9/20], Step [4400/5836], Loss: 0.008004
+Epoch [9/20], Step [4500/5836], Loss: 0.008658
+Epoch [9/20], Step [4600/5836], Loss: 0.008699
+Epoch [9/20], Step [4700/5836], Loss: 0.010642
+Epoch [9/20], Step [4800/5836], Loss: 0.010413
+Epoch [9/20], Step [4900/5836], Loss: 0.010354
+Epoch [9/20], Step [5000/5836], Loss: 0.010700
+Epoch [9/20], Step [5100/5836], Loss: 0.008781
+Epoch [9/20], Step [5200/5836], Loss: 0.008638
+Epoch [9/20], Step [5300/5836], Loss: 0.010662
+Epoch [9/20], Step [5400/5836], Loss: 0.008033
+Epoch [9/20], Step [5500/5836], Loss: 0.007869
+Epoch [9/20], Step [5600/5836], Loss: 0.008221
+Epoch [9/20], Step [5700/5836], Loss: 0.007604
+Epoch [9/20], Step [5800/5836], Loss: 0.009730
+Running epoch 9...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_9.ckpt ---
+Avg Latency: 72.93 ms (±0.09)
+Avg Z500 RMSE: 49.45 m^2/s^2
+Avg T850 RMSE: 0.60 K
+Avg Z500 ACC:  0.9989
+Epoch [10/20], Step [0/5836], Loss: 0.010010
+Epoch [10/20], Step [100/5836], Loss: 0.010047
+Epoch [10/20], Step [200/5836], Loss: 0.009921
+Epoch [10/20], Step [300/5836], Loss: 0.008737
+Epoch [10/20], Step [400/5836], Loss: 0.008241
+Epoch [10/20], Step [500/5836], Loss: 0.008389
+Epoch [10/20], Step [600/5836], Loss: 0.009739
+Epoch [10/20], Step [700/5836], Loss: 0.010571
+Epoch [10/20], Step [800/5836], Loss: 0.010441
+Epoch [10/20], Step [900/5836], Loss: 0.007812
+Epoch [10/20], Step [1000/5836], Loss: 0.008688
+Epoch [10/20], Step [1100/5836], Loss: 0.007740
+Epoch [10/20], Step [1200/5836], Loss: 0.010140
+Epoch [10/20], Step [1300/5836], Loss: 0.010393
+Epoch [10/20], Step [1400/5836], Loss: 0.008128
+Epoch [10/20], Step [1500/5836], Loss: 0.010101
+Epoch [10/20], Step [1600/5836], Loss: 0.009863
+Epoch [10/20], Step [1700/5836], Loss: 0.010333
+Epoch [10/20], Step [1800/5836], Loss: 0.008319
+Epoch [10/20], Step [1900/5836], Loss: 0.010651
+Epoch [10/20], Step [2000/5836], Loss: 0.008300
+Epoch [10/20], Step [2100/5836], Loss: 0.008045
+Epoch [10/20], Step [2200/5836], Loss: 0.008352
+Epoch [10/20], Step [2300/5836], Loss: 0.008440
+Epoch [10/20], Step [2400/5836], Loss: 0.010535
+Epoch [10/20], Step [2500/5836], Loss: 0.010275
+Epoch [10/20], Step [2600/5836], Loss: 0.007522
+Epoch [10/20], Step [2700/5836], Loss: 0.009549
+Epoch [10/20], Step [2800/5836], Loss: 0.009943
+Epoch [10/20], Step [2900/5836], Loss: 0.010139
+Epoch [10/20], Step [3000/5836], Loss: 0.009888
+Epoch [10/20], Step [3100/5836], Loss: 0.008202
+Epoch [10/20], Step [3200/5836], Loss: 0.010348
+Epoch [10/20], Step [3300/5836], Loss: 0.008082
+Epoch [10/20], Step [3400/5836], Loss: 0.009671
+Epoch [10/20], Step [3500/5836], Loss: 0.008434
+Epoch [10/20], Step [3600/5836], Loss: 0.007942
+Epoch [10/20], Step [3700/5836], Loss: 0.010385
+Epoch [10/20], Step [3800/5836], Loss: 0.007780
+Epoch [10/20], Step [3900/5836], Loss: 0.010314
+Epoch [10/20], Step [4000/5836], Loss: 0.008429
+Epoch [10/20], Step [4100/5836], Loss: 0.007895
+Epoch [10/20], Step [4200/5836], Loss: 0.009580
+Epoch [10/20], Step [4300/5836], Loss: 0.008262
+Epoch [10/20], Step [4400/5836], Loss: 0.008521
+Epoch [10/20], Step [4500/5836], Loss: 0.008073
+Epoch [10/20], Step [4600/5836], Loss: 0.009379
+Epoch [10/20], Step [4700/5836], Loss: 0.007990
+Epoch [10/20], Step [4800/5836], Loss: 0.010440
+Epoch [10/20], Step [4900/5836], Loss: 0.009816
+Epoch [10/20], Step [5000/5836], Loss: 0.010199
+Epoch [10/20], Step [5100/5836], Loss: 0.008044
+Epoch [10/20], Step [5200/5836], Loss: 0.008280
+Epoch [10/20], Step [5300/5836], Loss: 0.007615
+Epoch [10/20], Step [5400/5836], Loss: 0.008677
+Epoch [10/20], Step [5500/5836], Loss: 0.009205
+Epoch [10/20], Step [5600/5836], Loss: 0.007816
+Epoch [10/20], Step [5700/5836], Loss: 0.010128
+Epoch [10/20], Step [5800/5836], Loss: 0.008808
+Running epoch 10...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_10.ckpt ---
+Avg Latency: 72.97 ms (±0.11)
+Avg Z500 RMSE: 49.89 m^2/s^2
+Avg T850 RMSE: 0.60 K
+Avg Z500 ACC:  0.9988
+Epoch [11/20], Step [0/5836], Loss: 0.009758
+Epoch [11/20], Step [100/5836], Loss: 0.009456
+Epoch [11/20], Step [200/5836], Loss: 0.006882
+Epoch [11/20], Step [300/5836], Loss: 0.007918
+Epoch [11/20], Step [400/5836], Loss: 0.008077
+Epoch [11/20], Step [500/5836], Loss: 0.008122
+Epoch [11/20], Step [600/5836], Loss: 0.009960
+Epoch [11/20], Step [700/5836], Loss: 0.009607
+Epoch [11/20], Step [800/5836], Loss: 0.009655
+Epoch [11/20], Step [900/5836], Loss: 0.009321
+Epoch [11/20], Step [1000/5836], Loss: 0.007029
+Epoch [11/20], Step [1100/5836], Loss: 0.009663
+Epoch [11/20], Step [1200/5836], Loss: 0.009063
+Epoch [11/20], Step [1300/5836], Loss: 0.007705
+Epoch [11/20], Step [1400/5836], Loss: 0.008035
+Epoch [11/20], Step [1500/5836], Loss: 0.007021
+Epoch [11/20], Step [1600/5836], Loss: 0.009746
+Epoch [11/20], Step [1700/5836], Loss: 0.009833
+Epoch [11/20], Step [1800/5836], Loss: 0.009463
+Epoch [11/20], Step [1900/5836], Loss: 0.009227
+Epoch [11/20], Step [2000/5836], Loss: 0.007338
+Epoch [11/20], Step [2100/5836], Loss: 0.009845
+Epoch [11/20], Step [2200/5836], Loss: 0.009366
+Epoch [11/20], Step [2300/5836], Loss: 0.009390
+Epoch [11/20], Step [2400/5836], Loss: 0.007127
+Epoch [11/20], Step [2500/5836], Loss: 0.007662
+Epoch [11/20], Step [2600/5836], Loss: 0.009366
+Epoch [11/20], Step [2700/5836], Loss: 0.007403
+Epoch [11/20], Step [2800/5836], Loss: 0.007465
+Epoch [11/20], Step [2900/5836], Loss: 0.007975
+Epoch [11/20], Step [3000/5836], Loss: 0.010190
+Epoch [11/20], Step [3100/5836], Loss: 0.009861
+Epoch [11/20], Step [3200/5836], Loss: 0.007872
+Epoch [11/20], Step [3300/5836], Loss: 0.007180
+Epoch [11/20], Step [3400/5836], Loss: 0.009153
+Epoch [11/20], Step [3500/5836], Loss: 0.010344
+Epoch [11/20], Step [3600/5836], Loss: 0.009187
+Epoch [11/20], Step [3700/5836], Loss: 0.009176
+Epoch [11/20], Step [3800/5836], Loss: 0.007269
+Epoch [11/20], Step [3900/5836], Loss: 0.007968
+Epoch [11/20], Step [4000/5836], Loss: 0.007337
+Epoch [11/20], Step [4100/5836], Loss: 0.009560
+Epoch [11/20], Step [4200/5836], Loss: 0.009096
+Epoch [11/20], Step [4300/5836], Loss: 0.009519
+Epoch [11/20], Step [4400/5836], Loss: 0.007332
+Epoch [11/20], Step [4500/5836], Loss: 0.010542
+Epoch [11/20], Step [4600/5836], Loss: 0.007844
+Epoch [11/20], Step [4700/5836], Loss: 0.008070
+Epoch [11/20], Step [4800/5836], Loss: 0.007626
+Epoch [11/20], Step [4900/5836], Loss: 0.009743
+Epoch [11/20], Step [5000/5836], Loss: 0.007384
+Epoch [11/20], Step [5100/5836], Loss: 0.008856
+Epoch [11/20], Step [5200/5836], Loss: 0.008154
+Epoch [11/20], Step [5300/5836], Loss: 0.007937
+Epoch [11/20], Step [5400/5836], Loss: 0.008966
+Epoch [11/20], Step [5500/5836], Loss: 0.009243
+Epoch [11/20], Step [5600/5836], Loss: 0.009390
+Epoch [11/20], Step [5700/5836], Loss: 0.007538
+Epoch [11/20], Step [5800/5836], Loss: 0.010023
+Running epoch 11...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_11.ckpt ---
+Avg Latency: 113.44 ms (±14.84)
+Avg Z500 RMSE: 41.54 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9992
+Epoch [12/20], Step [0/5836], Loss: 0.007477
+Epoch [12/20], Step [100/5836], Loss: 0.007179
+Epoch [12/20], Step [200/5836], Loss: 0.009467
+Epoch [12/20], Step [300/5836], Loss: 0.010027
+Epoch [12/20], Step [400/5836], Loss: 0.010087
+Epoch [12/20], Step [500/5836], Loss: 0.008333
+Epoch [12/20], Step [600/5836], Loss: 0.010218
+Epoch [12/20], Step [700/5836], Loss: 0.008760
+Epoch [12/20], Step [800/5836], Loss: 0.007677
+Epoch [12/20], Step [900/5836], Loss: 0.009770
+Epoch [12/20], Step [1000/5836], Loss: 0.009613
+Epoch [12/20], Step [1100/5836], Loss: 0.010018
+Epoch [12/20], Step [1200/5836], Loss: 0.008230
+Epoch [12/20], Step [1300/5836], Loss: 0.009567
+Epoch [12/20], Step [1400/5836], Loss: 0.010008
+Epoch [12/20], Step [1500/5836], Loss: 0.010264
+Epoch [12/20], Step [1600/5836], Loss: 0.009702
+Epoch [12/20], Step [1700/5836], Loss: 0.007544
+Epoch [12/20], Step [1800/5836], Loss: 0.008240
+Epoch [12/20], Step [1900/5836], Loss: 0.009283
+Epoch [12/20], Step [2000/5836], Loss: 0.009832
+Epoch [12/20], Step [2100/5836], Loss: 0.007600
+Epoch [12/20], Step [2200/5836], Loss: 0.009428
+Epoch [12/20], Step [2300/5836], Loss: 0.007552
+Epoch [12/20], Step [2400/5836], Loss: 0.008120
+Epoch [12/20], Step [2500/5836], Loss: 0.007546
+Epoch [12/20], Step [2600/5836], Loss: 0.007503
+Epoch [12/20], Step [2700/5836], Loss: 0.007287
+Epoch [12/20], Step [2800/5836], Loss: 0.007426
+Epoch [12/20], Step [2900/5836], Loss: 0.007740
+Epoch [12/20], Step [3000/5836], Loss: 0.009881
+Epoch [12/20], Step [3100/5836], Loss: 0.009647
+Epoch [12/20], Step [3200/5836], Loss: 0.009561
+Epoch [12/20], Step [3300/5836], Loss: 0.007677
+Epoch [12/20], Step [3400/5836], Loss: 0.009563
+Epoch [12/20], Step [3500/5836], Loss: 0.008256
+Epoch [12/20], Step [3600/5836], Loss: 0.009392
+Epoch [12/20], Step [3700/5836], Loss: 0.010826
+Epoch [12/20], Step [3800/5836], Loss: 0.008242
+Epoch [12/20], Step [3900/5836], Loss: 0.007119
+Epoch [12/20], Step [4000/5836], Loss: 0.007083
+Epoch [12/20], Step [4100/5836], Loss: 0.007374
+Epoch [12/20], Step [4200/5836], Loss: 0.007343
+Epoch [12/20], Step [4300/5836], Loss: 0.007874
+Epoch [12/20], Step [4400/5836], Loss: 0.009589
+Epoch [12/20], Step [4500/5836], Loss: 0.010536
+Epoch [12/20], Step [4600/5836], Loss: 0.009762
+Epoch [12/20], Step [4700/5836], Loss: 0.009894
+Epoch [12/20], Step [4800/5836], Loss: 0.009186
+Epoch [12/20], Step [4900/5836], Loss: 0.008202
+Epoch [12/20], Step [5000/5836], Loss: 0.008136
+Epoch [12/20], Step [5100/5836], Loss: 0.007563
+Epoch [12/20], Step [5200/5836], Loss: 0.007482
+Epoch [12/20], Step [5300/5836], Loss: 0.008955
+Epoch [12/20], Step [5400/5836], Loss: 0.010092
+Epoch [12/20], Step [5500/5836], Loss: 0.007361
+Epoch [12/20], Step [5600/5836], Loss: 0.009995
+Epoch [12/20], Step [5700/5836], Loss: 0.007341
+Epoch [12/20], Step [5800/5836], Loss: 0.009609
+Running epoch 12...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_12.ckpt ---
+Avg Latency: 118.29 ms (±3.46)
+Avg Z500 RMSE: 41.89 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9992
+Epoch [13/20], Step [0/5836], Loss: 0.009263
+Epoch [13/20], Step [100/5836], Loss: 0.009525
+Epoch [13/20], Step [200/5836], Loss: 0.010097
+Epoch [13/20], Step [300/5836], Loss: 0.007759
+Epoch [13/20], Step [400/5836], Loss: 0.007624
+Epoch [13/20], Step [500/5836], Loss: 0.009254
+Epoch [13/20], Step [600/5836], Loss: 0.007385
+Epoch [13/20], Step [700/5836], Loss: 0.009912
+Epoch [13/20], Step [800/5836], Loss: 0.009981
+Epoch [13/20], Step [900/5836], Loss: 0.008061
+Epoch [13/20], Step [1000/5836], Loss: 0.009565
+Epoch [13/20], Step [1100/5836], Loss: 0.009280
+Epoch [13/20], Step [1200/5836], Loss: 0.010287
+Epoch [13/20], Step [1300/5836], Loss: 0.007739
+Epoch [13/20], Step [1400/5836], Loss: 0.007583
+Epoch [13/20], Step [1500/5836], Loss: 0.010521
+Epoch [13/20], Step [1600/5836], Loss: 0.007707
+Epoch [13/20], Step [1700/5836], Loss: 0.007455
+Epoch [13/20], Step [1800/5836], Loss: 0.009595
+Epoch [13/20], Step [1900/5836], Loss: 0.007578
+Epoch [13/20], Step [2000/5836], Loss: 0.007925
+Epoch [13/20], Step [2100/5836], Loss: 0.008881
+Epoch [13/20], Step [2200/5836], Loss: 0.009577
+Epoch [13/20], Step [2300/5836], Loss: 0.007454
+Epoch [13/20], Step [2400/5836], Loss: 0.008233
+Epoch [13/20], Step [2500/5836], Loss: 0.010135
+Epoch [13/20], Step [2600/5836], Loss: 0.009284
+Epoch [13/20], Step [2700/5836], Loss: 0.007944
+Epoch [13/20], Step [2800/5836], Loss: 0.007358
+Epoch [13/20], Step [2900/5836], Loss: 0.009334
+Epoch [13/20], Step [3000/5836], Loss: 0.008934
+Epoch [13/20], Step [3100/5836], Loss: 0.010300
+Epoch [13/20], Step [3200/5836], Loss: 0.009764
+Epoch [13/20], Step [3300/5836], Loss: 0.008049
+Epoch [13/20], Step [3400/5836], Loss: 0.007836
+Epoch [13/20], Step [3500/5836], Loss: 0.010194
+Epoch [13/20], Step [3600/5836], Loss: 0.009563
+Epoch [13/20], Step [3700/5836], Loss: 0.007505
+Epoch [13/20], Step [3800/5836], Loss: 0.007735
+Epoch [13/20], Step [3900/5836], Loss: 0.007142
+Epoch [13/20], Step [4000/5836], Loss: 0.007356
+Epoch [13/20], Step [4100/5836], Loss: 0.009556
+Epoch [13/20], Step [4200/5836], Loss: 0.007351
+Epoch [13/20], Step [4300/5836], Loss: 0.009633
+Epoch [13/20], Step [4400/5836], Loss: 0.009522
+Epoch [13/20], Step [4500/5836], Loss: 0.010030
+Epoch [13/20], Step [4600/5836], Loss: 0.009649
+Epoch [13/20], Step [4700/5836], Loss: 0.009487
+Epoch [13/20], Step [4800/5836], Loss: 0.007712
+Epoch [13/20], Step [4900/5836], Loss: 0.007997
+Epoch [13/20], Step [5000/5836], Loss: 0.009225
+Epoch [13/20], Step [5100/5836], Loss: 0.007560
+Epoch [13/20], Step [5200/5836], Loss: 0.008854
+Epoch [13/20], Step [5300/5836], Loss: 0.007818
+Epoch [13/20], Step [5400/5836], Loss: 0.007126
+Epoch [13/20], Step [5500/5836], Loss: 0.009351
+Epoch [13/20], Step [5600/5836], Loss: 0.009260
+Epoch [13/20], Step [5700/5836], Loss: 0.008300
+Epoch [13/20], Step [5800/5836], Loss: 0.009645
+Running epoch 13...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_13.ckpt ---
+Avg Latency: 115.15 ms (±11.86)
+Avg Z500 RMSE: 41.01 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9992
+Epoch [14/20], Step [0/5836], Loss: 0.007599
+Epoch [14/20], Step [100/5836], Loss: 0.008182
+Epoch [14/20], Step [200/5836], Loss: 0.009319
+Epoch [14/20], Step [300/5836], Loss: 0.007856
+Epoch [14/20], Step [400/5836], Loss: 0.007460
+Epoch [14/20], Step [500/5836], Loss: 0.008299
+Epoch [14/20], Step [600/5836], Loss: 0.006994
+Epoch [14/20], Step [700/5836], Loss: 0.009345
+Epoch [14/20], Step [800/5836], Loss: 0.008999
+Epoch [14/20], Step [900/5836], Loss: 0.009599
+Epoch [14/20], Step [1000/5836], Loss: 0.009991
+Epoch [14/20], Step [1100/5836], Loss: 0.007579
+Epoch [14/20], Step [1200/5836], Loss: 0.007390
+Epoch [14/20], Step [1300/5836], Loss: 0.009432
+Epoch [14/20], Step [1400/5836], Loss: 0.007382
+Epoch [14/20], Step [1500/5836], Loss: 0.009425
+Epoch [14/20], Step [1600/5836], Loss: 0.009506
+Epoch [14/20], Step [1700/5836], Loss: 0.007979
+Epoch [14/20], Step [1800/5836], Loss: 0.007701
+Epoch [14/20], Step [1900/5836], Loss: 0.007736
+Epoch [14/20], Step [2000/5836], Loss: 0.009570
+Epoch [14/20], Step [2100/5836], Loss: 0.009326
+Epoch [14/20], Step [2200/5836], Loss: 0.009284
+Epoch [14/20], Step [2300/5836], Loss: 0.009305
+Epoch [14/20], Step [2400/5836], Loss: 0.009770
+Epoch [14/20], Step [2500/5836], Loss: 0.009040
+Epoch [14/20], Step [2600/5836], Loss: 0.009858
+Epoch [14/20], Step [2700/5836], Loss: 0.009643
+Epoch [14/20], Step [2800/5836], Loss: 0.010071
+Epoch [14/20], Step [2900/5836], Loss: 0.007695
+Epoch [14/20], Step [3000/5836], Loss: 0.009477
+Epoch [14/20], Step [3100/5836], Loss: 0.007784
+Epoch [14/20], Step [3200/5836], Loss: 0.009275
+Epoch [14/20], Step [3300/5836], Loss: 0.009475
+Epoch [14/20], Step [3400/5836], Loss: 0.009497
+Epoch [14/20], Step [3500/5836], Loss: 0.007416
+Epoch [14/20], Step [3600/5836], Loss: 0.009830
+Epoch [14/20], Step [3700/5836], Loss: 0.007722
+Epoch [14/20], Step [3800/5836], Loss: 0.008001
+Epoch [14/20], Step [3900/5836], Loss: 0.009260
+Epoch [14/20], Step [4000/5836], Loss: 0.010436
+Epoch [14/20], Step [4100/5836], Loss: 0.009617
+Epoch [14/20], Step [4200/5836], Loss: 0.009114
+Epoch [14/20], Step [4300/5836], Loss: 0.009970
+Epoch [14/20], Step [4400/5836], Loss: 0.009378
+Epoch [14/20], Step [4500/5836], Loss: 0.010067
+Epoch [14/20], Step [4600/5836], Loss: 0.007302
+Epoch [14/20], Step [4700/5836], Loss: 0.010045
+Epoch [14/20], Step [4800/5836], Loss: 0.007293
+Epoch [14/20], Step [4900/5836], Loss: 0.009820
+Epoch [14/20], Step [5000/5836], Loss: 0.009357
+Epoch [14/20], Step [5100/5836], Loss: 0.007317
+Epoch [14/20], Step [5200/5836], Loss: 0.007626
+Epoch [14/20], Step [5300/5836], Loss: 0.007230
+Epoch [14/20], Step [5400/5836], Loss: 0.007200
+Epoch [14/20], Step [5500/5836], Loss: 0.009715
+Epoch [14/20], Step [5600/5836], Loss: 0.007805
+Epoch [14/20], Step [5700/5836], Loss: 0.007283
+Epoch [14/20], Step [5800/5836], Loss: 0.007250
+Running epoch 14...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_14.ckpt ---
+Avg Latency: 115.32 ms (±11.28)
+Avg Z500 RMSE: 41.12 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9992
+Epoch [15/20], Step [0/5836], Loss: 0.007384
+Epoch [15/20], Step [100/5836], Loss: 0.008244
+Epoch [15/20], Step [200/5836], Loss: 0.007346
+Epoch [15/20], Step [300/5836], Loss: 0.007531
+Epoch [15/20], Step [400/5836], Loss: 0.008361
+Epoch [15/20], Step [500/5836], Loss: 0.007778
+Epoch [15/20], Step [600/5836], Loss: 0.007670
+Epoch [15/20], Step [700/5836], Loss: 0.009594
+Epoch [15/20], Step [800/5836], Loss: 0.010003
+Epoch [15/20], Step [900/5836], Loss: 0.009607
+Epoch [15/20], Step [1000/5836], Loss: 0.009281
+Epoch [15/20], Step [1100/5836], Loss: 0.007827
+Epoch [15/20], Step [1200/5836], Loss: 0.009582
+Epoch [15/20], Step [1300/5836], Loss: 0.007545
+Epoch [15/20], Step [1400/5836], Loss: 0.008808
+Epoch [15/20], Step [1500/5836], Loss: 0.010256
+Epoch [15/20], Step [1600/5836], Loss: 0.009472
+Epoch [15/20], Step [1700/5836], Loss: 0.009488
+Epoch [15/20], Step [1800/5836], Loss: 0.007843
+Epoch [15/20], Step [1900/5836], Loss: 0.009878
+Epoch [15/20], Step [2000/5836], Loss: 0.009270
+Epoch [15/20], Step [2100/5836], Loss: 0.009576
+Epoch [15/20], Step [2200/5836], Loss: 0.009501
+Epoch [15/20], Step [2300/5836], Loss: 0.007891
+Epoch [15/20], Step [2400/5836], Loss: 0.009864
+Epoch [15/20], Step [2500/5836], Loss: 0.009769
+Epoch [15/20], Step [2600/5836], Loss: 0.007854
+Epoch [15/20], Step [2700/5836], Loss: 0.009741
+Epoch [15/20], Step [2800/5836], Loss: 0.010646
+Epoch [15/20], Step [2900/5836], Loss: 0.007373
+Epoch [15/20], Step [3000/5836], Loss: 0.009360
+Epoch [15/20], Step [3100/5836], Loss: 0.009685
+Epoch [15/20], Step [3200/5836], Loss: 0.009538
+Epoch [15/20], Step [3300/5836], Loss: 0.007425
+Epoch [15/20], Step [3400/5836], Loss: 0.009494
+Epoch [15/20], Step [3500/5836], Loss: 0.009582
+Epoch [15/20], Step [3600/5836], Loss: 0.007872
+Epoch [15/20], Step [3700/5836], Loss: 0.007477
+Epoch [15/20], Step [3800/5836], Loss: 0.007174
+Epoch [15/20], Step [3900/5836], Loss: 0.009617
+Epoch [15/20], Step [4000/5836], Loss: 0.010261
+Epoch [15/20], Step [4100/5836], Loss: 0.007824
+Epoch [15/20], Step [4200/5836], Loss: 0.010092
+Epoch [15/20], Step [4300/5836], Loss: 0.007095
+Epoch [15/20], Step [4400/5836], Loss: 0.009992
+Epoch [15/20], Step [4500/5836], Loss: 0.007676
+Epoch [15/20], Step [4600/5836], Loss: 0.007543
+Epoch [15/20], Step [4700/5836], Loss: 0.007263
+Epoch [15/20], Step [4800/5836], Loss: 0.009680
+Epoch [15/20], Step [4900/5836], Loss: 0.010067
+Epoch [15/20], Step [5000/5836], Loss: 0.009185
+Epoch [15/20], Step [5100/5836], Loss: 0.009427
+Epoch [15/20], Step [5200/5836], Loss: 0.009945
+Epoch [15/20], Step [5300/5836], Loss: 0.007083
+Epoch [15/20], Step [5400/5836], Loss: 0.007912
+Epoch [15/20], Step [5500/5836], Loss: 0.010267
+Epoch [15/20], Step [5600/5836], Loss: 0.009753
+Epoch [15/20], Step [5700/5836], Loss: 0.007246
+Epoch [15/20], Step [5800/5836], Loss: 0.009418
+Running epoch 15...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_15.ckpt ---
+Avg Latency: 72.93 ms (±0.07)
+Avg Z500 RMSE: 40.79 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9992
+Epoch [16/20], Step [0/5836], Loss: 0.010151
+Epoch [16/20], Step [100/5836], Loss: 0.007793
+Epoch [16/20], Step [200/5836], Loss: 0.007646
+Epoch [16/20], Step [300/5836], Loss: 0.007578
+Epoch [16/20], Step [400/5836], Loss: 0.007618
+Epoch [16/20], Step [500/5836], Loss: 0.008303
+Epoch [16/20], Step [600/5836], Loss: 0.007348
+Epoch [16/20], Step [700/5836], Loss: 0.006967
+Epoch [16/20], Step [800/5836], Loss: 0.007458
+Epoch [16/20], Step [900/5836], Loss: 0.007777
+Epoch [16/20], Step [1000/5836], Loss: 0.007231
+Epoch [16/20], Step [1100/5836], Loss: 0.008093
+Epoch [16/20], Step [1200/5836], Loss: 0.009366
+Epoch [16/20], Step [1300/5836], Loss: 0.009635
+Epoch [16/20], Step [1400/5836], Loss: 0.007706
+Epoch [16/20], Step [1500/5836], Loss: 0.007063
+Epoch [16/20], Step [1600/5836], Loss: 0.008268
+Epoch [16/20], Step [1700/5836], Loss: 0.009458
+Epoch [16/20], Step [1800/5836], Loss: 0.007993
+Epoch [16/20], Step [1900/5836], Loss: 0.007282
+Epoch [16/20], Step [2000/5836], Loss: 0.007573
+Epoch [16/20], Step [2100/5836], Loss: 0.010215
+Epoch [16/20], Step [2200/5836], Loss: 0.009846
+Epoch [16/20], Step [2300/5836], Loss: 0.007368
+Epoch [16/20], Step [2400/5836], Loss: 0.007435
+Epoch [16/20], Step [2500/5836], Loss: 0.007804
+Epoch [16/20], Step [2600/5836], Loss: 0.009644
+Epoch [16/20], Step [2700/5836], Loss: 0.009623
+Epoch [16/20], Step [2800/5836], Loss: 0.007564
+Epoch [16/20], Step [2900/5836], Loss: 0.007777
+Epoch [16/20], Step [3000/5836], Loss: 0.007500
+Epoch [16/20], Step [3100/5836], Loss: 0.007689
+Epoch [16/20], Step [3200/5836], Loss: 0.009579
+Epoch [16/20], Step [3300/5836], Loss: 0.007405
+Epoch [16/20], Step [3400/5836], Loss: 0.007502
+Epoch [16/20], Step [3500/5836], Loss: 0.007719
+Epoch [16/20], Step [3600/5836], Loss: 0.009678
+Epoch [16/20], Step [3700/5836], Loss: 0.007460
+Epoch [16/20], Step [3800/5836], Loss: 0.007378
+Epoch [16/20], Step [3900/5836], Loss: 0.007323
+Epoch [16/20], Step [4000/5836], Loss: 0.007680
+Epoch [16/20], Step [4100/5836], Loss: 0.009330
+Epoch [16/20], Step [4200/5836], Loss: 0.009361
+Epoch [16/20], Step [4300/5836], Loss: 0.007507
+Epoch [16/20], Step [4400/5836], Loss: 0.008993
+Epoch [16/20], Step [4500/5836], Loss: 0.009785
+Epoch [16/20], Step [4600/5836], Loss: 0.007090
+Epoch [16/20], Step [4700/5836], Loss: 0.010031
+Epoch [16/20], Step [4800/5836], Loss: 0.007507
+Epoch [16/20], Step [4900/5836], Loss: 0.009274
+Epoch [16/20], Step [5000/5836], Loss: 0.009485
+Epoch [16/20], Step [5100/5836], Loss: 0.007149
+Epoch [16/20], Step [5200/5836], Loss: 0.007125
+Epoch [16/20], Step [5300/5836], Loss: 0.007337
+Epoch [16/20], Step [5400/5836], Loss: 0.009384
+Epoch [16/20], Step [5500/5836], Loss: 0.007277
+Epoch [16/20], Step [5600/5836], Loss: 0.009481
+Epoch [16/20], Step [5700/5836], Loss: 0.010119
+Epoch [16/20], Step [5800/5836], Loss: 0.009456
+Running epoch 16...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_16.ckpt ---
+Avg Latency: 134.95 ms (±18.70)
+Avg Z500 RMSE: 40.61 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9992
+Epoch [17/20], Step [0/5836], Loss: 0.007537
+Epoch [17/20], Step [100/5836], Loss: 0.009875
+Epoch [17/20], Step [200/5836], Loss: 0.009476
+Epoch [17/20], Step [300/5836], Loss: 0.009565
+Epoch [17/20], Step [400/5836], Loss: 0.007575
+Epoch [17/20], Step [500/5836], Loss: 0.008685
+Epoch [17/20], Step [600/5836], Loss: 0.007477
+Epoch [17/20], Step [700/5836], Loss: 0.007429
+Epoch [17/20], Step [800/5836], Loss: 0.009352
+Epoch [17/20], Step [900/5836], Loss: 0.007782
+Epoch [17/20], Step [1000/5836], Loss: 0.010027
+Epoch [17/20], Step [1100/5836], Loss: 0.007633
+Epoch [17/20], Step [1200/5836], Loss: 0.007600
+Epoch [17/20], Step [1300/5836], Loss: 0.007951
+Epoch [17/20], Step [1400/5836], Loss: 0.007801
+Epoch [17/20], Step [1500/5836], Loss: 0.009159
+Epoch [17/20], Step [1600/5836], Loss: 0.008127
+Epoch [17/20], Step [1700/5836], Loss: 0.007419
+Epoch [17/20], Step [1800/5836], Loss: 0.008231
+Epoch [17/20], Step [1900/5836], Loss: 0.007346
+Epoch [17/20], Step [2000/5836], Loss: 0.009212
+Epoch [17/20], Step [2100/5836], Loss: 0.006974
+Epoch [17/20], Step [2200/5836], Loss: 0.007613
+Epoch [17/20], Step [2300/5836], Loss: 0.007287
+Epoch [17/20], Step [2400/5836], Loss: 0.007446
+Epoch [17/20], Step [2500/5836], Loss: 0.007730
+Epoch [17/20], Step [2600/5836], Loss: 0.007814
+Epoch [17/20], Step [2700/5836], Loss: 0.007510
+Epoch [17/20], Step [2800/5836], Loss: 0.009326
+Epoch [17/20], Step [2900/5836], Loss: 0.009117
+Epoch [17/20], Step [3000/5836], Loss: 0.010167
+Epoch [17/20], Step [3100/5836], Loss: 0.007975
+Epoch [17/20], Step [3200/5836], Loss: 0.007717
+Epoch [17/20], Step [3300/5836], Loss: 0.009021
+Epoch [17/20], Step [3400/5836], Loss: 0.009145
+Epoch [17/20], Step [3500/5836], Loss: 0.009891
+Epoch [17/20], Step [3600/5836], Loss: 0.009311
+Epoch [17/20], Step [3700/5836], Loss: 0.010199
+Epoch [17/20], Step [3800/5836], Loss: 0.007625
+Epoch [17/20], Step [3900/5836], Loss: 0.009076
+Epoch [17/20], Step [4000/5836], Loss: 0.007798
+Epoch [17/20], Step [4100/5836], Loss: 0.007747
+Epoch [17/20], Step [4200/5836], Loss: 0.009482
+Epoch [17/20], Step [4300/5836], Loss: 0.009350
+Epoch [17/20], Step [4400/5836], Loss: 0.008045
+Epoch [17/20], Step [4500/5836], Loss: 0.007721
+Epoch [17/20], Step [4600/5836], Loss: 0.008834
+Epoch [17/20], Step [4700/5836], Loss: 0.007428
+Epoch [17/20], Step [4800/5836], Loss: 0.009404
+Epoch [17/20], Step [4900/5836], Loss: 0.009280
+Epoch [17/20], Step [5000/5836], Loss: 0.007623
+Epoch [17/20], Step [5100/5836], Loss: 0.007285
+Epoch [17/20], Step [5200/5836], Loss: 0.007777
+Epoch [17/20], Step [5300/5836], Loss: 0.009438
+Epoch [17/20], Step [5400/5836], Loss: 0.007060
+Epoch [17/20], Step [5500/5836], Loss: 0.007429
+Epoch [17/20], Step [5600/5836], Loss: 0.009345
+Epoch [17/20], Step [5700/5836], Loss: 0.007298
+Epoch [17/20], Step [5800/5836], Loss: 0.007824
+Running epoch 17...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_17.ckpt ---
+Avg Latency: 108.69 ms (±7.90)
+Avg Z500 RMSE: 40.81 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9992
+Epoch [18/20], Step [0/5836], Loss: 0.006693
+Epoch [18/20], Step [100/5836], Loss: 0.007249
+Epoch [18/20], Step [200/5836], Loss: 0.007147
+Epoch [18/20], Step [300/5836], Loss: 0.009288
+Epoch [18/20], Step [400/5836], Loss: 0.007492
+Epoch [18/20], Step [500/5836], Loss: 0.009450
+Epoch [18/20], Step [600/5836], Loss: 0.009319
+Epoch [18/20], Step [700/5836], Loss: 0.007655
+Epoch [18/20], Step [800/5836], Loss: 0.009360
+Epoch [18/20], Step [900/5836], Loss: 0.009940
+Epoch [18/20], Step [1000/5836], Loss: 0.007310
+Epoch [18/20], Step [1100/5836], Loss: 0.009978
+Epoch [18/20], Step [1200/5836], Loss: 0.008993
+Epoch [18/20], Step [1300/5836], Loss: 0.007477
+Epoch [18/20], Step [1400/5836], Loss: 0.007365
+Epoch [18/20], Step [1500/5836], Loss: 0.007591
+Epoch [18/20], Step [1600/5836], Loss: 0.009595
+Epoch [18/20], Step [1700/5836], Loss: 0.009415
+Epoch [18/20], Step [1800/5836], Loss: 0.008108
+Epoch [18/20], Step [1900/5836], Loss: 0.007385
+Epoch [18/20], Step [2000/5836], Loss: 0.007347
+Epoch [18/20], Step [2100/5836], Loss: 0.007327
+Epoch [18/20], Step [2200/5836], Loss: 0.007731
+Epoch [18/20], Step [2300/5836], Loss: 0.009998
+Epoch [18/20], Step [2400/5836], Loss: 0.008977
+Epoch [18/20], Step [2500/5836], Loss: 0.009177
+Epoch [18/20], Step [2600/5836], Loss: 0.009383
+Epoch [18/20], Step [2700/5836], Loss: 0.007625
+Epoch [18/20], Step [2800/5836], Loss: 0.009149
+Epoch [18/20], Step [2900/5836], Loss: 0.007477
+Epoch [18/20], Step [3000/5836], Loss: 0.009577
+Epoch [18/20], Step [3100/5836], Loss: 0.007773
+Epoch [18/20], Step [3200/5836], Loss: 0.009511
+Epoch [18/20], Step [3300/5836], Loss: 0.009814
+Epoch [18/20], Step [3400/5836], Loss: 0.007053
+Epoch [18/20], Step [3500/5836], Loss: 0.007650
+Epoch [18/20], Step [3600/5836], Loss: 0.007506
+Epoch [18/20], Step [3700/5836], Loss: 0.007865
+Epoch [18/20], Step [3800/5836], Loss: 0.007580
+Epoch [18/20], Step [3900/5836], Loss: 0.007585
+Epoch [18/20], Step [4000/5836], Loss: 0.009639
+Epoch [18/20], Step [4100/5836], Loss: 0.009222
+Epoch [18/20], Step [4200/5836], Loss: 0.007591
+Epoch [18/20], Step [4300/5836], Loss: 0.007354
+Epoch [18/20], Step [4400/5836], Loss: 0.007034
+Epoch [18/20], Step [4500/5836], Loss: 0.009565
+Epoch [18/20], Step [4600/5836], Loss: 0.009256
+Epoch [18/20], Step [4700/5836], Loss: 0.009555
+Epoch [18/20], Step [4800/5836], Loss: 0.009381
+Epoch [18/20], Step [4900/5836], Loss: 0.007635
+Epoch [18/20], Step [5000/5836], Loss: 0.009859
+Epoch [18/20], Step [5100/5836], Loss: 0.009615
+Epoch [18/20], Step [5200/5836], Loss: 0.009790
+Epoch [18/20], Step [5300/5836], Loss: 0.009216
+Epoch [18/20], Step [5400/5836], Loss: 0.009588
+Epoch [18/20], Step [5500/5836], Loss: 0.009623
+Epoch [18/20], Step [5600/5836], Loss: 0.007886
+Epoch [18/20], Step [5700/5836], Loss: 0.008983
+Epoch [18/20], Step [5800/5836], Loss: 0.007917
+Running epoch 18...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_18.ckpt ---
+Avg Latency: 111.03 ms (±2.44)
+Avg Z500 RMSE: 40.69 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9992
+Epoch [19/20], Step [0/5836], Loss: 0.009406
+Epoch [19/20], Step [100/5836], Loss: 0.009529
+Epoch [19/20], Step [200/5836], Loss: 0.008184
+Epoch [19/20], Step [300/5836], Loss: 0.009239
+Epoch [19/20], Step [400/5836], Loss: 0.007222
+Epoch [19/20], Step [500/5836], Loss: 0.009779
+Epoch [19/20], Step [600/5836], Loss: 0.009006
+Epoch [19/20], Step [700/5836], Loss: 0.009730
+Epoch [19/20], Step [800/5836], Loss: 0.009236
+Epoch [19/20], Step [900/5836], Loss: 0.007231
+Epoch [19/20], Step [1000/5836], Loss: 0.010381
+Epoch [19/20], Step [1100/5836], Loss: 0.009319
+Epoch [19/20], Step [1200/5836], Loss: 0.009481
+Epoch [19/20], Step [1300/5836], Loss: 0.007030
+Epoch [19/20], Step [1400/5836], Loss: 0.007516
+Epoch [19/20], Step [1500/5836], Loss: 0.007476
+Epoch [19/20], Step [1600/5836], Loss: 0.009458
+Epoch [19/20], Step [1700/5836], Loss: 0.009218
+Epoch [19/20], Step [1800/5836], Loss: 0.007878
+Epoch [19/20], Step [1900/5836], Loss: 0.007304
+Epoch [19/20], Step [2000/5836], Loss: 0.009671
+Epoch [19/20], Step [2100/5836], Loss: 0.009541
+Epoch [19/20], Step [2200/5836], Loss: 0.009672
+Epoch [19/20], Step [2300/5836], Loss: 0.009434
+Epoch [19/20], Step [2400/5836], Loss: 0.007289
+Epoch [19/20], Step [2500/5836], Loss: 0.007709
+Epoch [19/20], Step [2600/5836], Loss: 0.009362
+Epoch [19/20], Step [2700/5836], Loss: 0.007146
+Epoch [19/20], Step [2800/5836], Loss: 0.009872
+Epoch [19/20], Step [2900/5836], Loss: 0.007367
+Epoch [19/20], Step [3000/5836], Loss: 0.010813
+Epoch [19/20], Step [3100/5836], Loss: 0.009312
+Epoch [19/20], Step [3200/5836], Loss: 0.008084
+Epoch [19/20], Step [3300/5836], Loss: 0.009242
+Epoch [19/20], Step [3400/5836], Loss: 0.009917
+Epoch [19/20], Step [3500/5836], Loss: 0.007635
+Epoch [19/20], Step [3600/5836], Loss: 0.008736
+Epoch [19/20], Step [3700/5836], Loss: 0.009222
+Epoch [19/20], Step [3800/5836], Loss: 0.007344
+Epoch [19/20], Step [3900/5836], Loss: 0.009072
+Epoch [19/20], Step [4000/5836], Loss: 0.009591
+Epoch [19/20], Step [4100/5836], Loss: 0.007271
+Epoch [19/20], Step [4200/5836], Loss: 0.007917
+Epoch [19/20], Step [4300/5836], Loss: 0.010284
+Epoch [19/20], Step [4400/5836], Loss: 0.010420
+Epoch [19/20], Step [4500/5836], Loss: 0.009958
+Epoch [19/20], Step [4600/5836], Loss: 0.009761
+Epoch [19/20], Step [4700/5836], Loss: 0.009662
+Epoch [19/20], Step [4800/5836], Loss: 0.007442
+Epoch [19/20], Step [4900/5836], Loss: 0.007331
+Epoch [19/20], Step [5000/5836], Loss: 0.007416
+Epoch [19/20], Step [5100/5836], Loss: 0.009472
+Epoch [19/20], Step [5200/5836], Loss: 0.009345
+Epoch [19/20], Step [5300/5836], Loss: 0.006855
+Epoch [19/20], Step [5400/5836], Loss: 0.009649
+Epoch [19/20], Step [5500/5836], Loss: 0.007268
+Epoch [19/20], Step [5600/5836], Loss: 0.007653
+Epoch [19/20], Step [5700/5836], Loss: 0.007855
+Epoch [19/20], Step [5800/5836], Loss: 0.009108
+Running epoch 19...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_19.ckpt ---
+Avg Latency: 110.82 ms (±1.98)
+Avg Z500 RMSE: 41.16 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9992
+Epoch [20/20], Step [0/5836], Loss: 0.007683
+Epoch [20/20], Step [100/5836], Loss: 0.007918
+Epoch [20/20], Step [200/5836], Loss: 0.007282
+Epoch [20/20], Step [300/5836], Loss: 0.009803
+Epoch [20/20], Step [400/5836], Loss: 0.009890
+Epoch [20/20], Step [500/5836], Loss: 0.008665
+Epoch [20/20], Step [600/5836], Loss: 0.007928
+Epoch [20/20], Step [700/5836], Loss: 0.007848
+Epoch [20/20], Step [800/5836], Loss: 0.009128
+Epoch [20/20], Step [900/5836], Loss: 0.007403
+Epoch [20/20], Step [1000/5836], Loss: 0.007433
+Epoch [20/20], Step [1100/5836], Loss: 0.007565
+Epoch [20/20], Step [1200/5836], Loss: 0.008991
+Epoch [20/20], Step [1300/5836], Loss: 0.007255
+Epoch [20/20], Step [1400/5836], Loss: 0.007145
+Epoch [20/20], Step [1500/5836], Loss: 0.007848
+Epoch [20/20], Step [1600/5836], Loss: 0.008966
+Epoch [20/20], Step [1700/5836], Loss: 0.007875
+Epoch [20/20], Step [1800/5836], Loss: 0.007216
+Epoch [20/20], Step [1900/5836], Loss: 0.009261
+Epoch [20/20], Step [2000/5836], Loss: 0.009493
+Epoch [20/20], Step [2100/5836], Loss: 0.007740
+Epoch [20/20], Step [2200/5836], Loss: 0.008260
+Epoch [20/20], Step [2300/5836], Loss: 0.009386
+Epoch [20/20], Step [2400/5836], Loss: 0.009299
+Epoch [20/20], Step [2500/5836], Loss: 0.007170
+Epoch [20/20], Step [2600/5836], Loss: 0.007408
+Epoch [20/20], Step [2700/5836], Loss: 0.009418
+Epoch [20/20], Step [2800/5836], Loss: 0.009509
+Epoch [20/20], Step [2900/5836], Loss: 0.008407
+Epoch [20/20], Step [3000/5836], Loss: 0.009089
+Epoch [20/20], Step [3100/5836], Loss: 0.009548
+Epoch [20/20], Step [3200/5836], Loss: 0.007766
+Epoch [20/20], Step [3300/5836], Loss: 0.007386
+Epoch [20/20], Step [3400/5836], Loss: 0.007066
+Epoch [20/20], Step [3500/5836], Loss: 0.007661
+Epoch [20/20], Step [3600/5836], Loss: 0.007177
+Epoch [20/20], Step [3700/5836], Loss: 0.008261
+Epoch [20/20], Step [3800/5836], Loss: 0.009591
+Epoch [20/20], Step [3900/5836], Loss: 0.009603
+Epoch [20/20], Step [4000/5836], Loss: 0.009441
+Epoch [20/20], Step [4100/5836], Loss: 0.010071
+Epoch [20/20], Step [4200/5836], Loss: 0.007702
+Epoch [20/20], Step [4300/5836], Loss: 0.009402
+Epoch [20/20], Step [4400/5836], Loss: 0.008314
+Epoch [20/20], Step [4500/5836], Loss: 0.007172
+Epoch [20/20], Step [4600/5836], Loss: 0.008012
+Epoch [20/20], Step [4700/5836], Loss: 0.010034
+Epoch [20/20], Step [4800/5836], Loss: 0.007481
+Epoch [20/20], Step [4900/5836], Loss: 0.007570
+Epoch [20/20], Step [5000/5836], Loss: 0.009693
+Epoch [20/20], Step [5100/5836], Loss: 0.007223
+Epoch [20/20], Step [5200/5836], Loss: 0.009185
+Epoch [20/20], Step [5300/5836], Loss: 0.009375
+Epoch [20/20], Step [5400/5836], Loss: 0.010184
+Epoch [20/20], Step [5500/5836], Loss: 0.007537
+Epoch [20/20], Step [5600/5836], Loss: 0.009482
+Epoch [20/20], Step [5700/5836], Loss: 0.008775
+Epoch [20/20], Step [5800/5836], Loss: 0.009427
+Running epoch 20...
+Dept Inside AFNONet: 6
+
+--- Results for weights/arshad/fine-tuned_four_years/pruned_6_layer/pruned_6_layer_epoch_20.ckpt ---
+Avg Latency: 72.92 ms (±0.06)
+Avg Z500 RMSE: 40.77 m^2/s^2
+Avg T850 RMSE: 0.57 K
+Avg Z500 ACC:  0.9992

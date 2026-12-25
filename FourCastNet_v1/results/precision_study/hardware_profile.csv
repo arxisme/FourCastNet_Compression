@@ -1,0 +1,13 @@
+model,precision,params_M,latency_ms,peak_vram_gb
+backbone,fp32,74.69,142.0,0.878
+backbone,fp16,74.69,42.7,0.839
+pruned_1_layer_kd_epoch_20,fp32,69.67,130.5,0.859
+pruned_1_layer_kd_epoch_20,fp16,69.67,39.2,0.811
+pruned_3_layer_kd_epoch_20,fp32,59.62,107.5,0.821
+pruned_3_layer_kd_epoch_20,fp16,59.62,32.4,0.756
+pruned_6_layer_kd_epoch_20,fp32,44.55,72.8,0.765
+pruned_6_layer_kd_epoch_20,fp16,44.55,22.1,0.674
+pruned_3_layer_ft_epoch_20,fp32,59.62,107.5,0.82
+pruned_3_layer_ft_epoch_20,fp16,59.62,32.7,0.756
+pruned_6_layer_ft_epoch_20,fp32,44.55,72.9,0.764
+pruned_6_layer_ft_epoch_20,fp16,44.55,22.4,0.673
