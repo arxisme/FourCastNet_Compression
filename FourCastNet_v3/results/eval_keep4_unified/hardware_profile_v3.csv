@@ -1,0 +1,6 @@
+depth,params_m,latency_ms,peak_vram_gb,model,speedup
+10,380.87,1157.74,50.548,Backbone_10L,1.0
+6,357.22,717.01,51.899,Keep6_CRPS_AR2,1.615
+4,345.4,505.84,51.82,Keep4_Raw,2.289
+4,345.4,499.23,51.82,Keep4_KD_Best,2.319
+4,345.4,498.34,51.82,Keep4_Joint_AR,2.323

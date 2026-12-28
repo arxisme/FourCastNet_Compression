@@ -32,12 +32,14 @@ FourCastNet_v3/
 │   ├── submit_verify_backbone_v3.sh
 │   ├── submit_h100_keep6.sh             # Stage 1 (15-ep Paired-Noise KD) + Stage 2 (5-ep MSE AR-2Step)
 │   ├── submit_h100_keep6_crps.sh        # Stage 3 (2-ep Spatial+Spectral CRPS E=4 + 2-ep AR-CRPS E=2)
-│   ├── submit_h100_keep4.sh             # Follow-up Keep-4 (2G + 2L) pipeline
+│   ├── submit_h100_keep4.sh             # Follow-up Keep-4 (2G + 2L) Joint KD + AR-CRPS pipeline
+│   ├── submit_h100_eval_unified.sh      # Unified 5-model evaluation (Backbone + Keep-6 + Keep-4 with 2D-Climatology ACC)
 │   └── submit_a100_keep6.sh             # Dual-A100-40GB 8-bit AdamW variant
 └── results/
     ├── rsa_v3/                          # 10x10 Global/Local RSA similarity heatmap
     ├── eval_keep6_full/                 # Backbone_10L vs Keep6_Raw vs Keep6_KD_Best vs Keep6_KD_AR CSVs & plots
-    └── eval_keep6_crps/                 # Backbone_10L vs Keep6_KD_AR vs Keep6_CRPS_1Step vs Keep6_CRPS_AR2 CSVs & plots
+    ├── eval_keep6_crps/                 # Backbone_10L vs Keep6_KD_AR vs Keep6_CRPS_1Step vs Keep6_CRPS_AR2 CSVs & plots
+    └── eval_keep4_unified/              # Unified 5-model evaluation (Backbone + Keep-6 + Keep-4) with 2D-Climatology ACC & plots
 ```
 
 ---
@@ -47,8 +49,8 @@ FourCastNet_v3/
 1. **Protecting Global SFNO Anchors While Pruning Local DISCO (`prune_v3.py`):**
    * FCN v3 alternates **2 Global SFNO blocks (`blocks.0, 5`)** (~93% of parameters, planetary teleconnections) with **8 Local DISCO blocks (`blocks.1..4, 6..9`)** (~75–80% of spatial FLOPs).
    * `prune_v3.py` strictly protects `{0, 5}` and deletes symmetric Local DISCO blocks while updating `num_layers` and `sfno_block_frequency` so stock NVIDIA Makani loads pruned models natively:
-     * **Keep-6 (`2G + 4L`):** Drops `[2, 4, 7, 9]` $\to$ `num_layers=6, sfno_block_frequency=3` (**`1.61×` H100 speedup**: `1152 ms → 715 ms/step`, `-38%` latency).
-     * **Keep-4 (`2G + 2L`):** Drops `[2, 3, 4, 7, 8, 9]` $\to$ `num_layers=4, sfno_block_frequency=2` (**`2.31×` H100 speedup**).
+     * **Keep-6 (`2G + 4L`):** Drops `[2, 4, 7, 9]` $\to$ `num_layers=6, sfno_block_frequency=3` (**`1.61×` H100 speedup**: `1157.7 ms → 717.0 ms/step`, `-38%` latency).
+     * **Keep-4 (`2G + 2L`):** Drops `[2, 3, 4, 7, 8, 9]` $\to$ `num_layers=4, sfno_block_frequency=2` (**`2.32×` H100 speedup**: `1157.7 ms → 498.3 ms/step`, `-57%` latency).
 2. **Paired-Noise KD $\to$ 2-Step AR Spatial+Spectral CRPS (`train_ft_kd_v3.py`):**
    * **Paired-Noise KD ($E=1$):** Feeds identical spherical diffusion noise draws $z_n$ into frozen teacher and pruned student ($\alpha = 0.85$), transferring spatial sharpness at $4\times$ lower cost than $E=4$ CRPS.
    * **Probabilistic Calibration (`--ar-crps`):** Polishing with unbiased fair **Spatial CRPS + $0.1 \times$ Spectral CRPS** (`RealSHT`) across 2-step autoregressive rollouts restores ensemble dispersion (`SSR` jumps from `0.35–0.39` under MSE-AR to **`0.621–0.708`**, reaching **93–98%** of `Backbone_10L`'s calibration).
@@ -105,8 +107,20 @@ python evaluate_and_profile_v3.py \
 
 ## Summary of Verified v3 Results (`E = 8` Members, `8` Seasonal 2018 Init Dates, Day 7 = `168h`)
 
-*(Sources: `results/eval_keep6_full/rollout_metrics_v3.csv`, `results/eval_keep6_crps/rollout_metrics_v3.csv`, `hardware_profile_v3.csv`)*  
-*(Note: `params_m` in `hardware_profile_v3.csv` reports PyTorch `p.numel()` [`380.87M` -> `357.22M`], where `complex64` spectral weights count 1 complex element = 2 real floats [`~710.9M` real scalars in Backbone]. Pass `--clim-path` pointing to `time_means_eval.npy` if 2D-climatology ACC is also desired alongside RMSE, CRPS, Spread, and SSR.)*
+*(Sources: `results/eval_keep4_unified/rollout_metrics_v3.csv` [unified 5-model run with 2D-climatology ACC], `results/eval_keep6_full/rollout_metrics_v3.csv`, `results/eval_keep6_crps/rollout_metrics_v3.csv`, and `hardware_profile_v3.csv`.)*  
+*(Note: `params_m` in `hardware_profile_v3.csv` reports PyTorch `p.numel()` [`380.87M` $\to$ `357.22M` (Keep-6) $\to$ `345.40M` (Keep-4)], where `complex64` spectral weights count 1 complex element = 2 real floats [`~710.9M` real scalars in Backbone].)*
+
+### A. Unified 5-Model Comparison (With 2D-Climatology ACC, `results/eval_keep4_unified/`)
+
+| Model | Blocks | H100 Latency / Speedup | Day-7 `Z500` RMSE / ACC | Day-7 `Z500` CRPS / SSR | Day-7 `T850` RMSE / ACC / SSR | Day-7 `T2M` RMSE / ACC / SSR |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`Backbone_10L`** | `2G + 8L` | `1157.7 ms` (`1.00×`) | **`516.88` / `0.868`** | **`220.74` / `0.752`** | **`2.52` / `0.873` / `0.760`** | **`2.13` / `0.922` / `0.725`** |
+| **`Keep6_CRPS_AR2`** *(Optimal Pareto)* | **`2G + 4L`** | **`717.0 ms` (`1.61×`)** | **`696.50` / `0.760`** | **`312.61` / `0.621`** | **`3.05` / `0.818` / `0.708`** | **`2.58` / `0.887` / `0.708`** |
+| `Keep4_Raw` *(Zero-Shot, -75% DISCO)* | `2G + 2L` | `505.8 ms` (`2.29×`) | `2729.79` / `0.028` | `2269.11` / `0.002` | `12.25` / `0.028` / `0.015` | `15.12` / `0.030` / `0.054` |
+| `Keep4_KD_Best` *(12-ep 1-Step KD)* | `2G + 2L` | `499.2 ms` (`2.32×`) | `2759.47` / `0.055` | `2441.58` / `0.019` | `13.34` / `0.078` / `0.033` | `17.43` / `0.045` / `0.062` |
+| **`Keep4_Joint_AR`** *(+ 4-ep Joint AR-CRPS+KD)* | `2G + 2L` | **`498.3 ms` (`2.32×`)** | **`1198.05` / `0.553`** | **`867.54` / `0.387`** | **`5.92` / `0.545` / `0.432`** | **`6.23` / `0.631` / `0.392`** |
+
+### B. Keep-6 Recovery Stage Progression (`results/eval_keep6_full/` & `results/eval_keep6_crps/`)
 
 | Model Stage | Blocks | H100 Latency / Speedup | Day-7 `Z500` RMSE | Day-7 `Z500` CRPS | Day-7 `Z500` Spread / SSR | Day-7 `T850` RMSE / CRPS / SSR | Day-7 `T2M` RMSE / CRPS / SSR |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
